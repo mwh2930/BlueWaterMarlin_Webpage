@@ -23,7 +23,7 @@ await page.evaluate(()=>document.documentElement.style.fontSize='200%');await ch
 mode='unavailable';await page.locator('#refresh-report').click();await page.waitForFunction(()=>document.getElementById('report-sheet').getAttribute('aria-busy')==='false');assert.equal(await page.locator('.report-text').count(),0);await check('unavailable');await page.screenshot({path:path.join(out,`${version}-${width}-unavailable.png`),fullPage:true});
 mode='scheduled';await page.clock.setFixedTime(new Date('2026-09-18T04:05:00Z'));await page.locator('#refresh-report').click();await page.waitForFunction(()=>document.getElementById('report-kind').textContent==='Scheduled update window');await check('scheduled');await page.screenshot({path:path.join(out,`${version}-${width}-scheduled.png`),fullPage:true});
 await page.goto(origin+'/');await page.screenshot({path:path.join(out,`${version}-${width}-home.png`),fullPage:true});await check('home');
-if(version==='after'){assert.equal(await page.locator('.site-nav').evaluate(e=>getComputedStyle(e).backdropFilter),'none');assert.equal(await page.locator('.hero-title').evaluate(e=>getComputedStyle(e).filter),'none');}
+if(version==='after'){assert.match(await page.locator('.site-nav').evaluate(e=>getComputedStyle(e).backdropFilter),/blur/);assert.equal(await page.locator('.hero-title').evaluate(e=>getComputedStyle(e).filter),'none');}
 assert.deepEqual(errors,[]);await ctx.close();}}
 fs.writeFileSync(path.join(out,'results.json'),JSON.stringify(results,null,2));console.log(`PASS ${results.length} responsive/state checks; text and provenance preserved; screenshots at ${out}`);
 }finally{await browser.close();}})().catch(e=>{console.error(e);process.exit(1)});
