@@ -150,7 +150,7 @@ def destination_page(template, row, rows):
         raise ValueError("the hub historical example must be isolated in its inert template before generating pages")
     ident = row["id"]
     name = escape(label(row))
-    title = f"{label(row)} Offshore Report — B.I.L.L. | BlueWater Marlin"
+    title = f"{label(row)} Offshore Report — B.I.L.L. | Blue.Water"
     description = (f"Read the B.I.L.L. offshore report for {label(row)} on the {COASTS[row['coast']]}. "
                    "Check report dates, source dates and availability for your destination.")
     canonical = ORIGIN + "/report/" + ident + "/"
