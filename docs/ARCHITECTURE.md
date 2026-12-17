@@ -44,7 +44,7 @@ to that preview remain unchanged.
 
 ## Shared assets
 
-- `assets/hero.jpg` is the homepage hero and social-preview image.
+- `assets/hero-sst.jpg` is the homepage hero and social-preview image.
 - `assets/css/pricing.css` is scoped to the homepage `#pricing` section. Plan cards
   use semantic headings and CSS subgrid with a flex fallback; mobile stacks the
   same content. Shared Pro limitations remain visible, and prelaunch buttons stay

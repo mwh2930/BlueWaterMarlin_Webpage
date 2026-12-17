@@ -18,7 +18,7 @@ offshore satellite chart app. Publisher: Red Oak Media House.
 | `404.html` | Recovery page for missing public routes. |
 | `staticwebapp.config.json` | Azure routes, MIME overrides, and production security headers. |
 | `support.js` | Runtime the pages load. Required — do not edit by hand. |
-| `assets/hero.jpg` | Hero photo. Provenance still to be established. |
+| `assets/hero-sst.jpg` | Hero background: SST map under a navy grid. |
 | `assets/css/public.css` | Shared base styling for support and system pages. |
 | `assets/css/pricing.css` | Scoped homepage pricing, responsive plan comparison, and restrained glass controls. |
 | `assets/css/sources.css` | Scoped dark-to-light source-page layout and inline-SVG motion. |

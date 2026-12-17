@@ -1,4 +1,4 @@
-# BlueWater Marlin — project properties
+# Blue.Water — project properties
 
 Marketing site for **B.I.L.L.** (Breaks. Isotherms. Layers. Location.), an
 offshore satellite chart app. Publisher: Red Oak Media House.
@@ -9,7 +9,7 @@ offshore satellite chart app. Publisher: Red Oak Media House.
 |---|---|
 | `index.html` | The site. Single Design Component, the deliverable. |
 | `Agent Review.dc.html` | Marketing-agent and market-agent review of the site. Update when the site changes materially. |
-| `assets/hero.jpg` | Hero photo (marlin, split water). Extracted from the original inline data URI — keep it a file, never re-inline. |
+| `assets/hero-sst.jpg` | Hero background: sea surface temperature map under a navy grid (replaces the marlin photo). Keep it a file, never re-inline. |
 | `data/readability.json` | Readability Index data the site fetches. `source: "illustration"` until a real month is counted. |
 | `backend/build-readability.mjs` | Local job: NOAA ERDDAP → `data/readability.json`. `--month YYYY-MM` for a published month. |
 | `backend/azure/` | Deployed backend: `ingest/` timer + `readability/` HTTP API + `schema.sql` + `deploy.md`. |
