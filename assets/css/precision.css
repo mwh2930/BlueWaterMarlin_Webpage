@@ -107,3 +107,35 @@
   :root .site-nav .site-nav-cta::after,
   :root .hero-primary .hero-actions > a::after { display: none; }
 }
+
+/* Report is a text link, not a button: reset the shared hero button chrome. */
+:root .hero-primary .hero-actions > a.report-link {
+  min-width: 0 !important;
+  min-height: 44px !important;
+  padding: 0 6px !important;
+  border: 0 !important;
+  border-radius: 6px !important;
+  background: none !important;
+  box-shadow: none !important;
+  -webkit-backdrop-filter: none !important;
+  backdrop-filter: none !important;
+  color: #8dccff !important;
+  font-weight: 500 !important;
+  text-shadow: 0 1px 10px rgba(0, 0, 0, .55) !important;
+}
+:root .hero-primary .hero-actions > a.report-link::after {
+  content: "\203A";
+  position: static;
+  height: auto;
+  background: none;
+  font-size: 1.35em;
+  line-height: 1;
+}
+:root .hero-primary .hero-actions > a.report-link:hover {
+  color: #fff !important;
+  background: none !important;
+}
+@media (forced-colors: active) {
+  :root .hero-primary .hero-actions > a.report-link { color: LinkText !important; background: none !important; border: 0 !important; }
+  :root .hero-primary .hero-actions > a.report-link::after { display: inline; }
+}
