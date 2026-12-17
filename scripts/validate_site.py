@@ -238,8 +238,8 @@ def validate() -> tuple[list[str], list[str]]:
     homepage = (ROOT / "index.html").read_text(encoding="utf-8")
     if "/report/" not in parsed_pages[Path("index.html")].footer_links:
         errors.append("index.html: footer must link to /report/")
-    if '>Free Report</a>' not in homepage:
-        errors.append("index.html: missing Free Report button")
+    if '>Report</a>' not in homepage:
+        errors.append("index.html: missing Report button")
     if 'href="/support/"' not in homepage:
         errors.append("index.html must link to the canonical /support/ route")
     if "/privacy/" not in homepage:
