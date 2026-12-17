@@ -32,7 +32,7 @@ if (!['127.0.0.1', 'localhost'].includes(new URL(origin).hostname)) throw Error(
         assert.match(await page.locator('#emodnet-title').locator('..').innerText(), /CC BY 4.0/);
         assert.ok(await page.getByRole('link', { name: 'MET licensing', exact: true }).count());
         assert.ok(await page.locator('a[href="https://doi.org/10.5285/4f68d5c7-45eb-f999-e063-7086abc036fa"]').count());
-        assert.match(await page.locator('#safety-title').locator('..').innerText(), /BlueWater Marlin is a planning tool, not a navigation system\./);
+        assert.match(await page.locator('#safety-title').locator('..').innerText(), /Blue.Water is a planning tool, not a navigation system\./);
         assert.equal(await page.locator('.s-motion-toggle').isDisabled(), true);
         assert.equal(await page.locator('.s-motion-toggle').getAttribute('aria-pressed'), 'true');
         for (const figure of await page.locator('svg[role="img"]').all()) {
