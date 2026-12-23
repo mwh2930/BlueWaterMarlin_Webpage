@@ -150,8 +150,8 @@ def destination_page(template, row, rows):
         raise ValueError("the hub historical example must be isolated in its inert template before generating pages")
     ident = row["id"]
     name = escape(label(row))
-    title = f"{label(row)} Offshore Report — B.I.L.L. | Blue.Water"
-    description = (f"Read the B.I.L.L. offshore report for {label(row)} on the {COASTS[row['coast']]}. "
+    title = f"{label(row)} Offshore Report | Blue.Water"
+    description = (f"Read the Blue.Water offshore report for {label(row)} on the {COASTS[row['coast']]}. "
                    "Check report dates, source dates and availability for your destination.")
     canonical = ORIGIN + "/report/" + ident + "/"
     page = with_directory(template, rows, ident)
@@ -173,7 +173,7 @@ def destination_page(template, row, rows):
     visible_sheet = re.sub(r'''\s+hidden(?:\s*=\s*(?:"[^"]*"|'[^']*'|[^\s>]+))?(?=\s|>)''',
                            "", page[opening:opening_end], flags=re.I)
     page = page[:opening] + visible_sheet + page[opening_end:]
-    page = replace_inner(page, "page-title", '<span class="report-name">B.I.L.L.</span> ' + name + ' Report')
+    page = replace_inner(page, "page-title", '<span class="report-name">Blue.Water</span> ' + name + ' Report')
     breadcrumb = ('<nav class="report-breadcrumb" aria-label="Breadcrumb"><ol>'
                   '<li><a href="/">Home</a></li><li><a href="/report/">Report</a></li>'
                   f'<li><span aria-current="page">{name}</span></li></ol></nav>')

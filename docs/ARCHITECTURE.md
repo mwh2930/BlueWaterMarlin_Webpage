@@ -74,7 +74,7 @@ run on every pull request; pushes to `main` deploy only after validation.
 
 The source page explains external observations, analyses, forecasts and reference
 layers, with exact provider identities, limitations and official attribution links.
-It does not document proprietary B.I.L.L. calculations. Dataset revisions and
+It does not document proprietary Blue.Water calculations. Dataset revisions and
 credits must be reviewed against the iOS/relay source registry and provider records.
 Update the visible review date when that review is performed.
 

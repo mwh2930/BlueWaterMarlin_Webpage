@@ -203,6 +203,9 @@ def validate() -> tuple[list[str], list[str]]:
         if duplicates:
             errors.append(f"{page}: duplicate ids: {', '.join(duplicates)}")
 
+        if "B.I.L.L." in text:
+            errors.append(f"{page}: retired product name B.I.L.L. found; use Blue.Water")
+
         if "http://" in text:
             errors.append(f"{page}: insecure http:// URL found")
 
@@ -251,8 +254,8 @@ def validate() -> tuple[list[str], list[str]]:
         "$99.99",
         "$8.33",
         "Free chart &amp; plans available.",
-        "B.I.L.L. Pro · Monthly",
-        "B.I.L.L. Pro · Annual",
+        "Blue.Water Pro · Monthly",
+        "Blue.Water Pro · Annual",
         "Final App Store price",
         "Coming soon",
         "supported regions",

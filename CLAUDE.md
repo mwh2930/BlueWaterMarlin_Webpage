@@ -1,6 +1,6 @@
 # Blue.Water — project properties
 
-Marketing site for **B.I.L.L.** (Breaks. Isotherms. Layers. Location.), an
+Marketing site for **Blue.Water**, an
 offshore satellite chart app. Publisher: Red Oak Media House.
 
 ## Files

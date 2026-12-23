@@ -77,7 +77,7 @@ availability.
 ## Website
 
 - The homepage **Free Report** button and footer **Report** link open `/report/`.
-- The **B.I.L.L. Offshore Report** hero has a centered destination selector and a
+- The **Blue.Water Offshore Report** hero has a centered destination selector and a
   static, labeled contour illustration. The illustration is not live data.
 - Explicit destination confirmation reveals and focuses the selected report
   heading without another button. Loading and failure information remains in the
