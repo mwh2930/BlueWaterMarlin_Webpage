@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Blue.Water Research — Ocean data you can check</title>
+<meta name="description" content="Blue.Water research tests how well public satellite ocean data holds up against measurements. Error tables are kept, and verified results will be posted here.">
+<link rel="canonical" href="https://www.bluewatermarlin.com/research/">
+<link rel="icon" href="/assets/logo/favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="Blue.Water Research: ocean data you can check">
+<meta property="og:description" content="How well do public satellite ocean maps hold up against measurements? Questions, methods and status from Blue.Water.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.bluewatermarlin.com/research/">
+<meta property="og:image" content="https://www.bluewatermarlin.com/assets/research/og-research.png">
+<meta property="og:image:alt" content="Blue.Water Research: ocean data you can check, over an illustration of contour rings around an ocean eddy">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/assets/css/research.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<nav class="nav" aria-label="Primary">
+  <div class="wrap">
+    <a href="/research/" aria-label="Blue.Water Research home"><img src="/assets/logo/blue-water-logo-light.svg" alt="Blue.Water" width="120" height="17"></a>
+    <div class="links">
+      <a href="#questions">What we study</a>
+      <a href="#methods">Methods</a>
+      <a href="#results">Results</a>
+      <a href="#next">What's next</a>
+      <a class="app" href="/">Blue.Water Marlin app</a>
+    </div>
+  </div>
+</nav>
+
+<main id="main">
+  <header class="opening">
+    <div class="wrap">
+      <p class="kicker">Blue.Water Research</p>
+      <h1>Ocean data you can check.</h1>
+      <p class="sub">We test how well public satellite ocean data holds up against real measurements. We keep the error tables, and results will be posted here as they are verified, including what does not work yet.</p>
+      <img src="/assets/research/hero.svg" alt="Illustration: nested contour rings around a raised dome of ocean surface, the shape of a warm-core eddy in satellite sea-height data" width="1200" height="520">
+    </div>
+  </header>
+
+  <section class="block" id="questions">
+    <div class="wrap">
+      <p class="kicker">What we study, and why</p>
+      <h2>How far can a satellite map be trusted?</h2>
+      <p class="lede">Offshore anglers and scientists both lean on satellite maps of sea temperature, color and height. Those maps have gaps, delays and errors. We measure them so the people using the maps know what they are looking at.</p>
+      <ul class="questions">
+        <li><b>How close are satellite sea temperatures to buoys?</b><span>Checked daily against NOAA buoy readings.</span></li>
+        <li><b>Can cloud gaps be filled reliably?</b><span>We test a method that estimates a hidden pixel from nearby clear ones.</span></li>
+        <li><b>How do eddies and temperature breaks relate to game fish and their bait?</b><span>Early research. No results yet.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="block tint" id="methods">
+    <div class="wrap">
+      <p class="kicker">Methods, in brief</p>
+      <h2>Public data, compared with measurements.</h2>
+      <ol class="method">
+        <li><b>Public sources, named.</b><span>Each provider is listed on the <a href="/sources/">data sources page</a>.</span></li>
+        <li><b>Compared with buoys.</b><span>Satellite temperatures are matched to NOAA buoy water temperatures from night-time readings, which limits sun warming.</span></li>
+        <li><b>Tested on data set aside.</b><span>For the cloud-gap method we set aside months never used for tuning, wrote the pass rules first and scored each test once.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="block" id="results">
+    <div class="wrap">
+      <p class="kicker">Results so far</p>
+      <h2>What the checks show, and their limits.</h2>
+      <figure class="fig" style="margin-top:24px">
+        <figcaption class="t">Satellite sea temperature against NOAA buoys, November to December 2026</figcaption>
+        <svg viewBox="0 0 700 300" role="img" aria-label="Bar chart of satellite sea-temperature difference from NOAA buoys, in degrees Celsius. Mean absolute difference: all buoys 0.75, Chesapeake Bay 0.67, Mid-Atlantic offshore 0.78. Root-mean-square difference: 1.24, 0.89 and 1.35.">
+<line x1="200" y1="26" x2="200" y2="236" stroke="#d7e2ec"/><text x="200" y="256" text-anchor="middle" font-family="Inter,Helvetica,Arial,sans-serif" font-size="13" fill="#4d5d6c">0.0</text>
+<line x1="308" y1="26" x2="308" y2="236" stroke="#d7e2ec"/><text x="308" y="256" text-anchor="middle" font-family="Inter,Helvetica,Arial,sans-serif" font-size="13" fill="#4d5d6c">0.4</text>
+<line x1="415" y1="26" x2="415" y2="236" stroke="#d7e2ec"/><text x="415" y="256" text-anchor="middle" font-family="Inter,Helvetica,Arial,sans-serif" font-size="13" fill="#4d5d6c">0.8</text>
+<line x1="522" y1="26" x2="522" y2="236" stroke="#d7e2ec"/><text x="522" y="256" text-anchor="middle" font-family="Inter,Helvetica,Arial,sans-serif" font-size="13" fill="#4d5d6c">1.2</text>
+<line x1="630" y1="26" x2="630" y2="236" stroke="#d7e2ec"/><text x="630" y="256" text-anchor="middle" font-family="Inter,Helvetica,Arial,sans-serif" font-size="13" fill="#4d5d6c">1.6</text>
+<text x="415" y="278" text-anchor="middle" font-family="Inter,Helvetica,Arial,sans-serif" font-size="13" fill="#4d5d6c">°C difference from the buoy</text>
+<text x="188" y="50" text-anchor="end" font-family="Inter,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#10202e">All 27 buoys</text><text x="188" y="68" text-anchor="end" font-family="Inter,Helvetica,Arial,sans-serif" font-size="11.5" fill="#4d5d6c">1,235 readings</text>
+<rect x="200" y="34" width="201.6" height="22" rx="3" fill="#0071e3"/><text x="410" y="50" font-family="Inter,Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#10202e">0.75</text>
+<rect x="200" y="60" width="333.2" height="22" rx="3" fill="#9cc7f2"/><text x="541" y="76" font-family="Inter,Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#10202e">1.24</text>
+<text x="188" y="118" text-anchor="end" font-family="Inter,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#10202e">Chesapeake Bay</text><text x="188" y="136" text-anchor="end" font-family="Inter,Helvetica,Arial,sans-serif" font-size="11.5" fill="#4d5d6c">7 buoys · 339 readings</text>
+<rect x="200" y="102" width="180.1" height="22" rx="3" fill="#0071e3"/><text x="388" y="118" font-family="Inter,Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#10202e">0.67</text>
+<rect x="200" y="128" width="239.2" height="22" rx="3" fill="#9cc7f2"/><text x="447" y="144" font-family="Inter,Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#10202e">0.89</text>
+<text x="188" y="186" text-anchor="end" font-family="Inter,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#10202e">Mid-Atlantic offshore</text><text x="188" y="204" text-anchor="end" font-family="Inter,Helvetica,Arial,sans-serif" font-size="11.5" fill="#4d5d6c">20 buoys · 896 readings</text>
+<rect x="200" y="170" width="209.6" height="22" rx="3" fill="#0071e3"/><text x="418" y="186" font-family="Inter,Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#10202e">0.78</text>
+<rect x="200" y="196" width="362.8" height="22" rx="3" fill="#9cc7f2"/><text x="571" y="212" font-family="Inter,Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#10202e">1.35</text>
+</svg>
+        <p>Dark bars: mean absolute difference. Light bars: root-mean-square difference, which counts large misses more. Satellite readings were within 1 °C (1.8 °F) of the buoy about 4 times in 5, with a mean absolute difference of about 0.75 °C (1.4 °F). Source: MUR sea-surface temperature analysis and NDBC buoy night-time readings (8 Nov to 28 Dec 2026, 1,235 readings, 27 buoys).</p>
+      </figure>
+      <h3 style="margin:28px 0 8px;font-size:19px">Limits of this check</h3>
+      <ul class="limits">
+        <li>One winter span in the Mid-Atlantic and Chesapeake Bay. No Gulf, no summer and no other coasts yet.</li>
+        <li>The buoys may also feed the satellite analysis, so this shows agreement with buoys, not independent accuracy.</li>
+        <li>Buoys read water about 1 m down; the satellite analysis describes the surface. Part of the difference is depth and daily mixing.</li>
+        <li>Differences were larger where temperature changes sharply, so no single number holds everywhere.</li>
+      </ul>
+      <h3 style="margin:28px 0 8px;font-size:19px">Filling cloud gaps</h3>
+      <p class="lede" style="margin-bottom:12px">In held-back tests on satellite data from four regions of the US East Coast and Gulf of Mexico, our method for estimating a hidden pixel from nearby clear ones cut the error against the seasonal average by about 38% for chlorophyll and about 57% for sea-surface temperature, within 60 km of real satellite pixels.</p>
+      <p class="lede">These tests measure agreement with other satellite pixels, not with in-water readings. The method is research in progress and is not in the Blue.Water Marlin app. Data: NOAA CoastWatch (chlorophyll includes Copernicus Sentinel-3 data from ESA and EUMETSAT).</p>
+    </div>
+  </section>
+
+  <section class="block tint" id="next">
+    <div class="wrap">
+      <p class="kicker">What is next</p>
+      <h2>Game fish, and a place to see the data.</h2>
+      <p class="lede">We have started on how marlin and other game fish, and the bait they feed on, relate to temperature breaks and eddies. There are no results yet, and we will not publish any before they are checked.</p>
+      <p class="lede" style="margin-bottom:0">A research dashboard on blue-water.studio will show methods, error tables and verified results. It is not open yet, and there is no date.</p>
+    </div>
+  </section>
+
+  <section class="block" id="contact">
+    <div class="wrap">
+      <h2>Talk to us.</h2>
+      <p class="lede">Researchers and students who want the methods or the error tables, or who want to compare notes: <a href="mailto:support@bluewatermarlin.com?subject=Blue.Water%20Research">support@bluewatermarlin.com</a>.</p>
+      <p class="lede" style="margin-bottom:0">The fishing app built on this work is <a href="/">Blue.Water Marlin</a>.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="links">
+      <a href="/">Blue.Water Marlin</a>
+      <a href="/sources/">Data sources</a>
+      <a href="/report/">Report</a>
+      <a href="/support/">Support</a>
+      <a href="/privacy/">Privacy</a>
+    </div>
+    <p>Contact: <a href="mailto:support@bluewatermarlin.com">support@bluewatermarlin.com</a></p>
+    <p>Data comes from public providers such as NASA, NOAA and the Copernicus programme. They supply the data; they have not reviewed or endorsed Blue.Water or its app. Blue.Water tools are educational planning aids, not navigation systems.</p>
+    <p>Blue.Water is published by Red Oak Media House, LLC.</p>
+  </div>
+</footer>
+</body>
+</html>

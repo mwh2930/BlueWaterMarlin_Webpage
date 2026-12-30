@@ -21,6 +21,7 @@ except (OSError, ValueError, KeyError, TypeError) as error:
 DESTINATION_PAGES = tuple(Path("report") / row["id"] / "index.html" for row in DESTINATION_ROWS)
 PUBLIC_PAGES = (
     Path("index.html"),
+    Path("research/index.html"),
     Path("support/index.html"),
     Path("privacy/index.html"),
     Path("sources/index.html"),
@@ -32,6 +33,7 @@ PUBLIC_PAGES = (
 CANONICAL_PAGES = set(PUBLIC_PAGES) - {Path("404.html")}
 EXPECTED_CANONICALS = {
     Path("index.html"): "https://www.bluewatermarlin.com/",
+    Path("research/index.html"): "https://www.bluewatermarlin.com/research/",
     Path("support/index.html"): "https://www.bluewatermarlin.com/support/",
     Path("privacy/index.html"): "https://www.bluewatermarlin.com/privacy/",
     Path("sources/index.html"): "https://www.bluewatermarlin.com/sources/",
@@ -233,13 +235,21 @@ def validate() -> tuple[list[str], list[str]]:
             if target_parser and unquote(parsed.fragment) not in target_parser.ids:
                 errors.append(f"{page}: missing fragment target for {attribute} {reference!r}")
 
-    for page in (Path("index.html"), Path("support/index.html")):
+    for page in (Path("index.html"), Path("research/index.html"), Path("support/index.html")):
         parser = parsed_pages.get(page)
         if parser and "/sources/" not in parser.footer_links:
             errors.append(f"{page}: footer must link to the canonical /sources/ route")
 
     homepage = (ROOT / "index.html").read_text(encoding="utf-8")
-    if "/report/" not in parsed_pages[Path("index.html")].footer_links:
+    research_home = (ROOT / "research/index.html").read_text(encoding="utf-8")
+    for needed in ('href="/"', 'href="/sources/"', 'href="/support/"', 'href="/privacy/"', '>Report</a>'):
+        if needed not in research_home:
+            errors.append(f"index.html (Blue.Water Research): missing link {needed}")
+    for banned in ("Blue.Water Pro", "BlueWater Marlin"):
+        for name, body in (("research/index.html", research_home), ("index.html", homepage)):
+            if banned in body:
+                errors.append(f"{name}: inconsistent product name {banned!r}; use Blue.Water Marlin / Blue.Water Marlin Pro")
+    if "/report/" not in parsed_pages[Path("research/index.html")].footer_links:
         errors.append("index.html: footer must link to /report/")
     if '>Report</a>' not in homepage:
         errors.append("index.html: missing Report button")
@@ -249,22 +259,23 @@ def validate() -> tuple[list[str], list[str]]:
         errors.append("index.html must link to the canonical /privacy/ route")
 
     required_homepage_copy = (
-        "Projection up to 48 hours",
         "$34.99",
         "$99.99",
         "$8.33",
-        "Free chart &amp; plans available.",
-        "Blue.Water Pro · Monthly",
-        "Blue.Water Pro · Annual",
+        "Start free. Go Pro when you need more.",
+        "Blue.Water Marlin Pro · Monthly",
+        "Blue.Water Marlin Pro · Annual",
         "Final App Store price",
         "Coming soon",
         "supported regions",
         "source or analysis time",
-        "no app-side interpolation",
     )
     for phrase in required_homepage_copy:
         if phrase not in homepage:
             errors.append(f"index.html: missing approved product copy {phrase!r}")
+
+    if "no app-side interpolation" not in (ROOT / "support/index.html").read_text(encoding="utf-8"):
+        errors.append("support/index.html: missing approved readout copy 'no app-side interpolation'")
 
     forbidden_homepage_copy = (
         "3&nbsp;days",
@@ -282,6 +293,9 @@ def validate() -> tuple[list[str], list[str]]:
         "every chart in this category",
         "being built in the open",
         "Planned",
+        "Project the break",
+        "Projection up to",
+        "no trackers",
         "planned",
     )
     for phrase in forbidden_homepage_copy:
@@ -329,7 +343,6 @@ def validate() -> tuple[list[str], list[str]]:
     support_copy = (ROOT / "support/index.html").read_text(encoding="utf-8")
     required_support_copy = (
         "Previously loaded SST, chlorophyll, and sargassum grids",
-        "no app-side interpolation",
         "source or analysis time",
     )
     for phrase in required_support_copy:
