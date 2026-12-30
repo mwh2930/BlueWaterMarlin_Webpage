@@ -71,9 +71,18 @@ h2,.lede,.opening p.sub,h1{text-wrap:balance}
 .questions{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}@media(min-width:700px){.questions{grid-template-columns:1fr 1fr}}
 .opening .wrap{padding-top:calc(var(--sec) + 24px)!important}
 footer .links{row-gap:4px;column-gap:20px}footer .links a{padding:8px 0}
-/* Metal finish on section titles: brushed graphite steel on the light page */
-h2{color:#1d2935}
+/* Metal finish on section titles: smooth dark steel with a narrow soft highlight near the top.
+   Every stop is at least 4.5:1 against the page backgrounds. Padding keeps descenders inside the painted box. */
+h2{color:#1d2935;padding-bottom:.16em;margin-bottom:calc(16px - .16em)}
 @supports ((-webkit-background-clip:text) or (background-clip:text)){
-h2{background-image:linear-gradient(180deg,#0e1822 6%,#2c3a47 32%,#7c8b99 54%,#1f2c38 74%,#3a4a59 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;filter:drop-shadow(0 1px 0 rgba(255,255,255,.9))}
+h2{background-image:linear-gradient(180deg,#16222e 0%,#566a7e 13%,#26364a 30%,#2c3d4f 62%,#16222e 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;filter:drop-shadow(0 1px 0 rgba(255,255,255,.85))}
 }
 @media(prefers-contrast:more),(forced-colors:active){h2{background:none;filter:none;color:#10202e;-webkit-text-fill-color:#10202e}}
+/* one center line in the results block: centered heading, centered blocks with left-aligned text inside */
+#results .kicker,#results h2{text-align:center}
+#results figure.fig,#results h3,#results ul.limits,#results .lede{max-width:68ch;margin-left:auto;margin-right:auto;text-align:left}
+#results figure.fig{max-width:860px;margin-top:48px!important}
+#results ul.limits{padding-left:1.2em}
+.method{margin-top:48px}
+#results h3,#results ul.limits,#results .lede{margin-left:auto!important;margin-right:auto!important}#results h3{margin-top:40px!important}
+#results h3,#results ul.limits,#results .lede{max-width:660px!important;width:100%}

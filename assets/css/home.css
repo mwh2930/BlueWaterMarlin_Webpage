@@ -116,11 +116,11 @@ section#pricing .pricing-terms,section#pricing .pricing-intro,section#pricing .p
 footer .links{justify-content:center}
 @media(max-width:560px){#pricing .pricing-terms{padding-inline:0}}
 footer .links{row-gap:4px;column-gap:20px}footer .links a{padding:8px 0}
-/* Metal finish on section titles: polished steel gradient with a fine brushed grain.
-   Gradient text uses drop-shadow (text-shadow would show through the clear fill). */
-.band h2,section#pricing h2{color:#e8eef3;-webkit-text-fill-color:#e8eef3;text-shadow:none}
+/* Metal finish on section titles: polished steel, wide tonal range, crisp top highlight and a slight bevel.
+   Gradient text uses drop-shadow (text-shadow would show through the clear fill). Padding keeps descenders inside the painted box. */
+.band h2,section#pricing h2{color:#dfe7ee;-webkit-text-fill-color:#dfe7ee;text-shadow:none;padding-bottom:.16em;margin-bottom:calc(16px - .16em);line-height:1.14}
 @supports ((-webkit-background-clip:text) or (background-clip:text)){
-.band h2,section#pricing h2{background-image:repeating-linear-gradient(90deg,rgba(255,255,255,0) 0 2px,rgba(8,16,26,.07) 2px 3px),linear-gradient(180deg,#ffffff 6%,#e9eff4 30%,#aab8c4 54%,#f6f9fb 72%,#b4c2ce 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;filter:drop-shadow(0 1px 1px rgba(0,0,0,.45)) drop-shadow(0 6px 18px rgba(0,0,0,.35))}
+.band h2,section#pricing h2{background-image:repeating-linear-gradient(90deg,rgba(255,255,255,0) 0 3px,rgba(0,0,0,.06) 3px 4px),linear-gradient(180deg,#ffffff 0%,#f4f8fb 14%,#b9c6d2 34%,#7f8e9d 50%,#dfe8ef 62%,#93a2b1 82%,#cbd6e0 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;filter:drop-shadow(0 -1px 0 rgba(255,255,255,.55)) drop-shadow(0 1px 0 rgba(0,0,0,.65)) drop-shadow(0 8px 18px rgba(0,0,0,.4))}
 }
 section#pricing h2 span,section#pricing h2 em{-webkit-text-fill-color:inherit}
 @media(prefers-contrast:more),(forced-colors:active){.band h2,section#pricing h2{background:none;filter:none;color:#fff;-webkit-text-fill-color:#fff}}
