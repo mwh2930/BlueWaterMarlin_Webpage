@@ -151,3 +151,15 @@ html{scroll-padding-top:84px}
 .ocean .grid .card p{max-width:26ch;text-wrap:balance}
 .scene:before{background:linear-gradient(to bottom,rgba(4,20,31,.3) 0%,rgba(4,20,31,0) 22%,rgba(4,20,31,.22) 46%,rgba(4,20,31,.72) 58%,rgba(4,20,31,.84) 74%,#07070a 100%)}
 @media(prefers-contrast:more){.scene:before{background:rgba(4,20,31,.85)}}
+
+/* Titles that may wrap: each wrapped line gets its own copy of the steel gradient so no line is darker than another */
+@supports ((-webkit-background-clip:text) or (background-clip:text)){
+.band h2:has(.ln2),section#pricing h2:has(.ln2){background:none}
+.band h2 .ln2,section#pricing h2 .ln2{background-image:linear-gradient(180deg,#ffffff 0%,#eef3f8 22%,#c3cfda 46%,#9aa9b8 60%,#d6e0ea 80%,#eef3f8 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+}
+@media(prefers-contrast:more),(forced-colors:active){.band h2 .ln2,section#pricing h2 .ln2{background:none;color:#fff;-webkit-text-fill-color:#fff}}
+#availability{padding-bottom:calc(var(--sec) * .5)}
+
+/* Closing wordmark uses the same SVG logo (with the blue dot) as the top bar */
+.wordmark{display:flex;justify-content:center;align-items:center;font-size:0;line-height:0}
+.wordmark img{display:block;height:clamp(34px,5vw,46px);width:auto;max-width:78%}
