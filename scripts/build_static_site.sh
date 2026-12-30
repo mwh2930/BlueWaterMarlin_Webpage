@@ -36,6 +36,10 @@ cp -R "$repository_root/assets" "$repository_root/data" \
   "$repository_root/privacy" "$repository_root/support" "$repository_root/sources" "$repository_root/research" \
   "$repository_root/report" "$destination/"
 
+# Content-hash every stylesheet and script URL so visitors never mix a new page
+# with a stale cached file.
+python3 "$repository_root/scripts/version_assets.py" "$destination"
+
 test -s "$destination/index.html"
 test -s "$destination/privacy/index.html"
 test -s "$destination/support/index.html"
