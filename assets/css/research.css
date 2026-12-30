@@ -75,7 +75,7 @@ footer .links{row-gap:4px;column-gap:20px}footer .links a{padding:8px 0}
    Every stop is at least 4.5:1 against the page backgrounds. Padding keeps descenders inside the painted box. */
 h2{color:#1d2935;padding-bottom:.16em;margin-bottom:calc(16px - .16em)}
 @supports ((-webkit-background-clip:text) or (background-clip:text)){
-h2{background-image:linear-gradient(180deg,#16222e 0%,#566a7e 13%,#26364a 30%,#2c3d4f 62%,#16222e 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;filter:drop-shadow(0 1px 0 rgba(255,255,255,.85))}
+h2{background-image:linear-gradient(180deg,#16222e 0%,#566a7e 13%,#26364a 30%,#2c3d4f 62%,#16222e 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;filter:drop-shadow(0 1px 1px rgba(255,255,255,.7))}
 }
 @media(prefers-contrast:more),(forced-colors:active){h2{background:none;filter:none;color:#10202e;-webkit-text-fill-color:#10202e}}
 /* one center line in the results block: centered heading, centered blocks with left-aligned text inside */

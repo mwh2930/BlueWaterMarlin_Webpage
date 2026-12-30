@@ -116,11 +116,15 @@ section#pricing .pricing-terms,section#pricing .pricing-intro,section#pricing .p
 footer .links{justify-content:center}
 @media(max-width:560px){#pricing .pricing-terms{padding-inline:0}}
 footer .links{row-gap:4px;column-gap:20px}footer .links a{padding:8px 0}
-/* Metal finish on section titles: polished steel, wide tonal range, crisp top highlight and a slight bevel.
-   Gradient text uses drop-shadow (text-shadow would show through the clear fill). Padding keeps descenders inside the painted box. */
+/* Metal finish on section titles: one smooth brushed-steel gradient, no grain lines and no hard edge lines.
+   Earlier version had a 1px white and a 1px black drop-shadow (read as a pale rim above and a dark lip below on phones)
+   and a 3px vertical stripe layer (streaks at 3x). Now: smooth vertical gradient + one soft shadow for lift. */
 .band h2,section#pricing h2{color:#dfe7ee;-webkit-text-fill-color:#dfe7ee;text-shadow:none;padding-bottom:.16em;margin-bottom:calc(16px - .16em);line-height:1.14}
 @supports ((-webkit-background-clip:text) or (background-clip:text)){
-.band h2,section#pricing h2{background-image:repeating-linear-gradient(90deg,rgba(255,255,255,0) 0 3px,rgba(0,0,0,.06) 3px 4px),linear-gradient(180deg,#ffffff 0%,#f4f8fb 14%,#b9c6d2 34%,#7f8e9d 50%,#dfe8ef 62%,#93a2b1 82%,#cbd6e0 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;filter:drop-shadow(0 -1px 0 rgba(255,255,255,.55)) drop-shadow(0 1px 0 rgba(0,0,0,.65)) drop-shadow(0 8px 18px rgba(0,0,0,.4))}
+.band h2,section#pricing h2{background-image:linear-gradient(180deg,#ffffff 0%,#eef3f8 22%,#c3cfda 46%,#9aa9b8 60%,#d6e0ea 80%,#eef3f8 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;filter:drop-shadow(0 2px 10px rgba(0,0,0,.42))}
+/* two-line titles: each line gets its own gradient so the second line is as bright as the first */
+.band h2:has(.ln){background:none}
+.band h2 .ln{display:block;padding-bottom:.04em;background-image:linear-gradient(180deg,#ffffff 0%,#eef3f8 22%,#c3cfda 46%,#9aa9b8 60%,#d6e0ea 80%,#eef3f8 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
 }
 section#pricing h2 span,section#pricing h2 em{-webkit-text-fill-color:inherit}
-@media(prefers-contrast:more),(forced-colors:active){.band h2,section#pricing h2{background:none;filter:none;color:#fff;-webkit-text-fill-color:#fff}}
+@media(prefers-contrast:more),(forced-colors:active){.band h2,section#pricing h2,.band h2 .ln{background:none;filter:none;color:#fff;-webkit-text-fill-color:#fff}}
