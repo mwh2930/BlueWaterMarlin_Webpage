@@ -71,3 +71,9 @@ h2,.lede,.opening p.sub,h1{text-wrap:balance}
 .questions{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}@media(min-width:700px){.questions{grid-template-columns:1fr 1fr}}
 .opening .wrap{padding-top:calc(var(--sec) + 24px)!important}
 footer .links{row-gap:4px;column-gap:20px}footer .links a{padding:8px 0}
+/* Metal finish on section titles: brushed graphite steel on the light page */
+h2{color:#1d2935}
+@supports ((-webkit-background-clip:text) or (background-clip:text)){
+h2{background-image:linear-gradient(180deg,#0e1822 6%,#2c3a47 32%,#7c8b99 54%,#1f2c38 74%,#3a4a59 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;filter:drop-shadow(0 1px 0 rgba(255,255,255,.9))}
+}
+@media(prefers-contrast:more),(forced-colors:active){h2{background:none;filter:none;color:#10202e;-webkit-text-fill-color:#10202e}}
