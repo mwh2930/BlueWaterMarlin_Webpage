@@ -46,3 +46,13 @@ footer p{margin:8px auto 0;max-width:70ch;text-align:center;font-size:12px;color
 @media(min-width:760px){.product{grid-template-columns:1.2fr 1fr}}
 .grid.two{grid-template-columns:repeat(auto-fit,minmax(340px,1fr))}
 @media(max-width:420px){.nav .wrap{gap:14px}.nav .links{gap:14px}.grid.two{grid-template-columns:1fr}}
+
+.figs{display:grid;gap:20px}
+.figs .diagram-card{max-width:none !important;width:100%}
+.diagram-viewport{width:100%;overflow:hidden}
+.diagram-viewport>svg{display:block;width:100%;height:auto}
+@keyframes dome-swell{0%,100%{transform:scaleY(.94)}50%{transform:scaleY(1.06)}}
+@keyframes radar-pulse{0%,100%{transform:translateY(0);opacity:.62}50%{transform:translateY(4px);opacity:1}}
+@keyframes flow-pulse{0%,100%{transform:translate(0,0);opacity:.62}50%{transform:translate(5px,-2px);opacity:1}}
+@media (prefers-reduced-motion:reduce){.figs *{animation:none !important}}
+@media(max-width:600px){.diagram-card{padding:18px 15px 16px !important;border-radius:15px !important}.diagram-card figcaption{font-size:15px !important}}

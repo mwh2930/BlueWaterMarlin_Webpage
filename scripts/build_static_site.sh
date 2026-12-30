@@ -18,7 +18,7 @@ destination="$repository_root/.azure-dist"
 python3 "$repository_root/scripts/build_report_pages.py" --check
 
 if find "$repository_root/assets" "$repository_root/data" \
-  "$repository_root/privacy" "$repository_root/support" "$repository_root/sources" "$repository_root/app" \
+  "$repository_root/privacy" "$repository_root/support" "$repository_root/sources" "$repository_root/research" \
   "$repository_root/report" -type l | grep -q .; then
   echo "Symbolic links are not permitted in the Azure artifact inputs." >&2
   exit 1
@@ -33,7 +33,7 @@ cp "$repository_root/index.html" "$repository_root/404.html" \
   "$repository_root/support.html" "$repository_root/support.js" \
   "$repository_root/staticwebapp.config.json" "$destination/"
 cp -R "$repository_root/assets" "$repository_root/data" \
-  "$repository_root/privacy" "$repository_root/support" "$repository_root/sources" "$repository_root/app" \
+  "$repository_root/privacy" "$repository_root/support" "$repository_root/sources" "$repository_root/research" \
   "$repository_root/report" "$destination/"
 
 test -s "$destination/index.html"
