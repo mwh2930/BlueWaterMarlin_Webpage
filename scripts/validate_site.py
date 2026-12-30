@@ -267,7 +267,7 @@ def validate() -> tuple[list[str], list[str]]:
         "Blue.Water Marlin Pro · Annual",
         "The App Store shows the final price and terms",
         "Not in the App Store yet",
-        "source or analysis time",
+        "every reading shows how old it is",
     )
     for phrase in required_homepage_copy:
         if phrase not in homepage:
@@ -347,7 +347,7 @@ def validate() -> tuple[list[str], list[str]]:
     support_copy = (ROOT / "support/index.html").read_text(encoding="utf-8")
     required_support_copy = (
         "Previously loaded sea-temperature grids",
-        "source or analysis time",
+        "every reading shows how old it is",
     )
     for phrase in required_support_copy:
         if phrase not in support_copy:
