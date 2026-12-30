@@ -68,3 +68,5 @@ section.block .kicker{text-align:center}
 ul.limits{padding-left:1.1em;max-width:68ch}
 h2,.lede,.opening p.sub,h1{text-wrap:balance}
 @media(max-width:560px){.nav .links{gap:16px}}
+.questions{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}@media(min-width:700px){.questions{grid-template-columns:1fr 1fr}}
+.opening .wrap{padding-top:calc(var(--sec) + 24px)!important}

@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Blue.Water Research — Ocean data you can check</title>
-<meta name="description" content="Blue.Water research tests how well public satellite ocean data holds up against measurements. Error tables are kept, and verified results will be posted here.">
+<meta name="description" content="Blue.Water research tests how well public satellite ocean data holds up against measurements. We keep the error tables.">
 <link rel="canonical" href="https://www.bluewatermarlin.com/research/">
 <link rel="icon" href="/assets/logo/favicon.svg" type="image/svg+xml">
 <meta property="og:title" content="Blue.Water Research: ocean data you can check">
-<meta property="og:description" content="How well do public satellite ocean maps hold up against measurements? Questions, methods and status from Blue.Water.">
+<meta property="og:description" content="How well do public satellite ocean maps hold up against measurements? Questions, methods and results from Blue.Water.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.bluewatermarlin.com/research/">
 <meta property="og:image" content="https://www.bluewatermarlin.com/assets/research/og-research.png">
@@ -22,7 +22,7 @@
   <div class="wrap">
     <a href="/research/" aria-label="Blue.Water Research home"><img src="/assets/logo/blue-water-logo-light.svg" alt="Blue.Water" width="120" height="17"></a>
     <div class="links">
-      <a class="app" href="/">Blue.Water Marlin app</a>
+      <a class="app" href="/">App</a>
       <a href="mailto:support@bluewatermarlin.com">Contact</a>
     </div>
   </div>
@@ -33,7 +33,7 @@
     <div class="wrap">
       <p class="kicker">Blue.Water Research</p>
       <h1>Ocean data you can check.</h1>
-      <p class="sub">We test how well public satellite ocean data holds up against real measurements. We keep the error tables, and results will be posted here as they are verified, including what does not work yet.</p>
+      <p class="sub">We test how well public satellite ocean data holds up against real measurements. We keep the error tables and state the limits of every check.</p>
       <img src="/assets/research/hero.svg" alt="Illustration: nested contour rings around a raised dome of ocean surface, the shape of a warm-core eddy in satellite sea-height data" width="1200" height="520">
     </div>
   </header>
@@ -46,7 +46,6 @@
       <ul class="questions">
         <li><b>How close are satellite sea temperatures to buoys?</b><span>Checked daily against NOAA buoy readings.</span></li>
         <li><b>Can cloud gaps be filled reliably?</b><span>We test a method that estimates a hidden pixel from nearby clear ones.</span></li>
-        <li><b>How do eddies and temperature breaks relate to game fish and their bait?</b><span>Early research. No results yet.</span></li>
       </ul>
     </div>
   </section>
@@ -90,23 +89,14 @@
       </figure>
       <h3 style="margin:28px 0 8px;font-size:19px">Limits of this check</h3>
       <ul class="limits">
-        <li>One winter span in the Mid-Atlantic and Chesapeake Bay. No Gulf, no summer and no other coasts yet.</li>
+        <li>One winter span in the Mid-Atlantic and Chesapeake Bay. No Gulf, no summer and no other coasts.</li>
         <li>The buoys may also feed the satellite analysis, so this shows agreement with buoys, not independent accuracy.</li>
         <li>Buoys read water about 1 m down; the satellite analysis describes the surface. Part of the difference is depth and daily mixing.</li>
         <li>Differences were larger where temperature changes sharply, so no single number holds everywhere.</li>
       </ul>
       <h3 style="margin:28px 0 8px;font-size:19px">Filling cloud gaps</h3>
       <p class="lede" style="margin-bottom:12px">In held-back tests on satellite data from four regions of the US East Coast and Gulf of Mexico, our method for estimating a hidden pixel from nearby clear ones cut the error against the seasonal average by about 38% for chlorophyll and about 57% for sea-surface temperature, within 60 km of real satellite pixels.</p>
-      <p class="lede">These tests measure agreement with other satellite pixels, not with in-water readings. The method is research in progress and is not in the Blue.Water Marlin app. Data: NOAA CoastWatch (chlorophyll includes Copernicus Sentinel-3 data from ESA and EUMETSAT).</p>
-    </div>
-  </section>
-
-  <section class="block tint" id="next">
-    <div class="wrap">
-      <p class="kicker">What is next</p>
-      <h2>Game fish, and a place to see the data.</h2>
-      <p class="lede">We have started on how marlin and other game fish, and the bait they feed on, relate to temperature breaks and eddies. There are no results yet, and we will not publish any before they are checked.</p>
-      <p class="lede" style="margin-bottom:0">A research dashboard on blue-water.studio will show methods, error tables and verified results. It is not open yet, and there is no date.</p>
+      <p class="lede">These tests measure agreement with other satellite pixels, not with in-water readings. The method is not in the Blue.Water Marlin app. Data: NOAA CoastWatch (chlorophyll includes Copernicus Sentinel-3 data from ESA and EUMETSAT).</p>
     </div>
   </section>
 

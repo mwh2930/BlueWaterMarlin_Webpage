@@ -265,9 +265,8 @@ def validate() -> tuple[list[str], list[str]]:
         "Start free. Go Pro when you need more.",
         "Blue.Water Marlin Pro · Monthly",
         "Blue.Water Marlin Pro · Annual",
-        "Final App Store price",
-        "Coming soon",
-        "supported regions",
+        "The App Store shows the final price and terms",
+        "Not in the App Store yet",
         "source or analysis time",
     )
     for phrase in required_homepage_copy:
@@ -297,6 +296,11 @@ def validate() -> tuple[list[str], list[str]]:
         "Projection up to",
         "no trackers",
         "planned",
+        "Coming soon",
+        "in development",
+        "will be posted",
+        "no date",
+        "Early research",
     )
     for phrase in forbidden_homepage_copy:
         if phrase in homepage:
@@ -342,7 +346,7 @@ def validate() -> tuple[list[str], list[str]]:
 
     support_copy = (ROOT / "support/index.html").read_text(encoding="utf-8")
     required_support_copy = (
-        "Previously loaded SST, chlorophyll, and sargassum grids",
+        "Previously loaded sea-temperature grids",
         "source or analysis time",
     )
     for phrase in required_support_copy:
