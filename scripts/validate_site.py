@@ -269,11 +269,13 @@ def validate() -> tuple[list[str], list[str]]:
         "Coming soon",
         "supported regions",
         "source or analysis time",
-        "no app-side interpolation",
     )
     for phrase in required_homepage_copy:
         if phrase not in homepage:
             errors.append(f"index.html: missing approved product copy {phrase!r}")
+
+    if "no app-side interpolation" not in (ROOT / "support/index.html").read_text(encoding="utf-8"):
+        errors.append("support/index.html: missing approved readout copy 'no app-side interpolation'")
 
     forbidden_homepage_copy = (
         "3&nbsp;days",
@@ -341,7 +343,6 @@ def validate() -> tuple[list[str], list[str]]:
     support_copy = (ROOT / "support/index.html").read_text(encoding="utf-8")
     required_support_copy = (
         "Previously loaded SST, chlorophyll, and sargassum grids",
-        "no app-side interpolation",
         "source or analysis time",
     )
     for phrase in required_support_copy:

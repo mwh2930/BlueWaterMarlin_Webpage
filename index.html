@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Blue.Water — Ocean data, tested before it is trusted</title>
-<meta name="description" content="Blue.Water turns public satellite and buoy data into offshore tools and tests them against measurements. Home of the Blue.Water Marlin fishing app.">
+<title>Blue.Water — Ocean data you can check</title>
+<meta name="description" content="Blue.Water builds offshore ocean tools from public satellite data and checks them against real measurements. Home of the Blue.Water Marlin fishing app.">
 <link rel="canonical" href="https://www.bluewatermarlin.com/">
 <link rel="icon" href="/assets/logo/favicon.svg" type="image/svg+xml">
 <meta property="og:title" content="Blue.Water">
-<meta property="og:description" content="Ocean data, tested before it is trusted. Home of the Blue.Water Marlin fishing app.">
+<meta property="og:description" content="Ocean data you can check. Home of the Blue.Water Marlin fishing app.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.bluewatermarlin.com/">
 <meta property="og:image" content="https://www.bluewatermarlin.com/assets/hero-sst.jpg">
@@ -31,32 +31,30 @@
   <section class="hero">
     <div class="wrap">
       <h1>Blue<span>.</span>Water</h1>
-      <p class="sub">Ocean data, tested against measurements before it is trusted.</p>
+      <p class="sub">Ocean data you can check.</p>
       <div class="btns">
-        <a class="btn" href="/app/">Blue.Water Marlin, the fishing app</a>
-        <a class="btn ghost" href="/sources/">Data sources</a>
+        <a class="btn" href="/app/">The fishing app</a>
+        <a class="btn ghost" href="#proof">How we check it</a>
       </div>
     </div>
   </section>
 
   <section class="band" id="about">
     <div class="wrap">
-      <p class="eyebrow">Who we are</p>
-      <h2>Independent ocean research, built for people who fish it.</h2>
-      <p class="lede">Blue.Water takes public satellite, altimetry and buoy data and turns it into tools for offshore anglers. We work on how to read that data honestly: what it shows, how old it is, and how far it can be trusted. The fishing app is how those tools reach the water.</p>
+      <p class="eyebrow">What we do</p>
+      <h2>Public ocean data, made usable and measured.</h2>
+      <p class="lede">Blue.Water takes public satellite, sea-height and buoy data and turns it into tools for people offshore. Then we check them against real measurements wherever we can. The Blue.Water Marlin fishing app is where they reach anglers.</p>
     </div>
   </section>
 
   <section class="band alt" id="proof">
     <div class="wrap">
-      <p class="eyebrow">How the data is proven</p>
-      <h2>Every number has to earn its place.</h2>
-      <p class="lede">We do not ask anyone to take a satellite color on faith. This is the path we are building every tool toward, and what we have done so far is described below.</p>
+      <p class="eyebrow">How we check it</p>
+      <h2>Three checks behind the data.</h2>
       <ol class="steps">
-        <li><b>Start from public data.</b><span>Sea temperature, sea height, ocean color, wind and tides from public providers. Each source is named on the <a href="/sources/">data sources page</a>.</span></li>
-        <li><b>Compare with what was measured.</b><span>We check satellite temperatures against NOAA buoy readings and keep the error table, including where the satellite is weakest.</span></li>
-        <li><b>Test on data set aside in advance.</b><span>For our gap-filling method we set aside months that were never used for tuning, wrote the pass rules first and scored each test once. It is not in the app yet.</span></li>
-        <li><b>Show age and limits.</b><span>Older data keeps its age label instead of being hidden or passed off as current. Clouds, gaps and estimates are marked as such.</span></li>
+        <li><b>Public sources, named.</b><span>Sea temperature, sea height, ocean color, wind and tides come from public providers, each listed on the <a href="/sources/">data sources page</a>.</span></li>
+        <li><b>Compared with measurements.</b><span>We check satellite temperatures against NOAA buoy readings and keep the error table, including where the satellite is weakest.</span></li>
+        <li><b>Tested on data set aside.</b><span>For our cloud-gap method we set aside months that were never used for tuning, wrote the pass rules first and scored each test once.</span></li>
       </ol>
     </div>
   </section>
@@ -64,13 +62,13 @@
   <section class="band" id="research">
     <div class="wrap">
       <p class="eyebrow">Research</p>
-      <h2>What we are working on.</h2>
-      <p class="lede">This is work in progress. We have not published findings on fish or whales, and we say so until we have.</p>
+      <h2>Current work.</h2>
+      <p class="lede">No findings on fish or whales yet. Here is where each piece stands.</p>
       <div class="grid two">
-        <article class="card"><span class="tag">Built into the app</span><h3>Reading the water</h3><p>Sea temperature, ocean color, currents and eddies, with source age shown on screen. Accuracy checks against buoys run daily.</p></article>
+        <article class="card"><span class="tag">Built into the app</span><h3>Reading the water</h3><p>Sea temperature, ocean color, currents and eddies, with the source date shown. Buoy accuracy checks run daily.</p></article>
         <article class="card"><span class="tag">In testing</span><h3>Filling cloud gaps</h3><p>In held-back tests on NOAA satellite data from the US East Coast and Gulf of Mexico, our method for estimating a hidden pixel from nearby clear ones cut the error against the seasonal average by about 38% for chlorophyll and about 57% for sea-surface temperature, within 60 km of real satellite pixels. These tests measure agreement with other satellite pixels, not in-water readings. It is research in progress and is not in the Blue.Water Marlin app. Data: NOAA CoastWatch.</p></article>
-        <article class="card"><span class="tag">Early research</span><h3>Game fish and their food</h3><p>How marlin and other game fish relate to temperature breaks, eddies and bait. No results yet.</p></article>
-        <article class="card"><span class="tag">Coming</span><h3>Research dashboard</h3><p>A place on blue-water.studio to see the methods, error tables and results as they are verified. It is not open yet and has no date.</p></article>
+        <article class="card"><span class="tag">Early research</span><h3>Game fish and their food</h3><p>How marlin and other game fish relate to temperature breaks, eddies and bait. Early research; no results yet.</p></article>
+        <article class="card"><span class="tag">Coming</span><h3>Research dashboard</h3><p>A place on blue-water.studio to see methods, error tables and verified results. Not open yet; no date.</p></article>
       </div>
     </div>
   </section>
@@ -81,13 +79,13 @@
         <div>
           <p class="eyebrow">The app</p>
           <h2>Blue.Water Marlin</h2>
-          <p class="lede" style="margin-bottom:0">An offshore satellite chart app for anglers: sea temperature, water color, currents and eddies, with projection tools in Blue.Water Marlin Pro. It is not in the App Store yet.</p>
-          <div class="btns" style="justify-content:flex-start;margin-top:22px"><a class="btn" href="/app/">See the app and pricing</a></div>
+          <p class="lede" style="margin-bottom:0">Satellite sea temperature, water color and currents for offshore fishing, with the date on every reading. Not in the App Store yet.</p>
+          <div class="btns" style="justify-content:flex-start;margin-top:22px"><a class="btn" href="/app/">See the app</a></div>
         </div>
         <div class="card"><h3>Where it runs</h3><p>iPhone and iPad first. A web version is in development, with no date yet.</p>
           <div class="pill-row"><span class="pill">iPhone</span><span class="pill">iPad</span><span class="pill">Web: in development</span></div></div>
       </div>
-      <p class="family">Blue.Water is the research and the family name. Blue.Water Marlin is the fishing app. Blue.Water Marlin Pro is its subscription.</p>
+      <p class="family">Blue.Water is the research. Blue.Water Marlin is the fishing app, and Blue.Water Marlin Pro is its subscription.</p>
     </div>
   </section>
 </main>
