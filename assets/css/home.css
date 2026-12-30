@@ -144,3 +144,10 @@ footer p{line-height:1.5;text-wrap:pretty}
 /* Anchor jumps (#pricing, #availability...) land below the floating top bar (12px + 48px bar + breathing room) */
 html{scroll-padding-top:84px}
 [id]{scroll-margin-top:84px}
+
+/* Feature cards: centered text, equal card height, balanced line breaks, calmer map behind them */
+.ocean .grid .card{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;text-align:center;min-height:136px;padding:32px 24px 28px}
+.ocean .grid .card h3{margin:0 0 8px}
+.ocean .grid .card p{max-width:26ch;text-wrap:balance}
+.scene:before{background:linear-gradient(to bottom,rgba(4,20,31,.3) 0%,rgba(4,20,31,0) 22%,rgba(4,20,31,.22) 46%,rgba(4,20,31,.72) 58%,rgba(4,20,31,.84) 74%,#07070a 100%)}
+@media(prefers-contrast:more){.scene:before{background:rgba(4,20,31,.85)}}
