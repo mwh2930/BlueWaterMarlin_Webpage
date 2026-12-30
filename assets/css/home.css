@@ -128,3 +128,15 @@ footer .links{row-gap:4px;column-gap:20px}footer .links a{padding:8px 0}
 }
 section#pricing h2 span,section#pricing h2 em{-webkit-text-fill-color:inherit}
 @media(prefers-contrast:more),(forced-colors:active){.band h2,section#pricing h2,.band h2 .ln{background:none;filter:none;color:#fff;-webkit-text-fill-color:#fff}}
+
+/* Reading comfort (type review). Sizes follow Apple's text styles (Body 17, Subheadline 15 minimum for running text, Footnote 13);
+   line height 1.5 for small running text (WCAG 1.4.12 text-spacing tolerance); no orphans via text-wrap:pretty;
+   off-white rather than pure white; stronger shade behind the title block on phones where the map is brightest. */
+.card p{font-size:16px;line-height:1.5;text-wrap:pretty}
+.lede{line-height:1.45}
+.ocean .lede{color:rgba(255,255,255,.92)}
+.ocean .card p{color:rgba(255,255,255,.9)}
+footer p,footer .links a{font-size:13px}
+footer p{line-height:1.5;text-wrap:pretty}
+.pricing-terms,.pricing-intro{line-height:1.5}
+@media(max-width:600px){.ocean>.wrap:before{height:520px;background:radial-gradient(closest-side,rgba(3,14,24,.82),rgba(3,14,24,.52) 62%,rgba(3,14,24,0))}}
