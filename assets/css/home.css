@@ -9,7 +9,7 @@ a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
 .skip-link{position:absolute;left:-999px}.skip-link:focus{left:12px;top:12px;background:#fff;color:#000;padding:8px 12px;z-index:99}
 .wrap{max-width:980px;margin:0 auto;padding:0 24px}
 /* floating glass nav */
-.nav{position:sticky;top:12px;z-index:50;margin:12px auto 0;width:min(980px,calc(100% - 24px));height:48px;border-radius:24px;background:rgba(22,28,38,.62);backdrop-filter:blur(24px) saturate(180%);-webkit-backdrop-filter:blur(24px) saturate(180%);border:1px solid var(--glass-edge);box-shadow:0 8px 32px -12px rgba(0,0,0,.6),inset 0 1px 0 rgba(255,255,255,.12)}
+.nav{position:sticky;top:12px;z-index:50;margin:12px auto 0;width:min(980px,calc(100% - 24px));height:48px;border-radius:24px;background:rgba(22,28,38,.8);backdrop-filter:blur(24px) saturate(180%);-webkit-backdrop-filter:blur(24px) saturate(180%);border:1px solid var(--glass-edge);box-shadow:0 8px 32px -12px rgba(0,0,0,.6),inset 0 1px 0 rgba(255,255,255,.12)}
 .nav .wrap{display:flex;align-items:center;gap:24px;height:46px;max-width:none;padding:0 20px}
 .nav img{height:14px;width:auto;display:block}
 .nav .links{margin-left:auto;display:flex;gap:24px}
