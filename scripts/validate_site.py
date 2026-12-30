@@ -347,7 +347,7 @@ def validate() -> tuple[list[str], list[str]]:
     support_copy = (ROOT / "support/index.html").read_text(encoding="utf-8")
     required_support_copy = (
         "Previously loaded sea-temperature grids",
-        "every reading shows how old it is",
+        "source or analysis time",
     )
     for phrase in required_support_copy:
         if phrase not in support_copy:
