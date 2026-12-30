@@ -62,3 +62,9 @@ ul.limits{margin-inline:auto}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 footer{text-align:center}footer .links{justify-content:center}footer p{margin-inline:auto}
 section.block .kicker{text-align:center}
+
+#results .kicker,#results h2,#results h3,#results .lede,#results ul.limits{text-align:left;margin-left:0;margin-right:0}
+#results h2{max-width:none}#results .lede{max-width:68ch;margin-bottom:12px}
+ul.limits{padding-left:1.1em;max-width:68ch}
+h2,.lede,.opening p.sub,h1{text-wrap:balance}
+@media(max-width:560px){.nav .links{gap:16px}}
