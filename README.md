@@ -250,8 +250,9 @@ Azure Static Web Apps publishes the allow-listed artifact produced by
 `scripts/build_static_site.sh` after validation passes on `main`. The canonical
 host is `www.bluewatermarlin.com`; the deployment deliberately excludes source,
 backend, documentation, archives, and Git metadata. GoDaddy remains the DNS
-provider. `CNAME` is retained only while the former GitHub Pages apex serves as
-a temporary cutover fallback.
+provider. Both `bluewatermarlin.com` and `www.bluewatermarlin.com` are attached to
+the Azure Static Web App; the former GitHub Pages copy and its `CNAME` file were
+retired on 2026-12-30 (restore `CNAME` only to bring Pages back).
 
 ## Architecture and conventions
 

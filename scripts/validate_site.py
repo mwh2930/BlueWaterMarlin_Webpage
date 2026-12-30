@@ -169,8 +169,8 @@ def validate() -> tuple[list[str], list[str]]:
         except (OSError, ValueError, KeyError, TypeError) as error:
             errors.append("Generated destination pages: " + str(error))
 
-    if not (ROOT / "CNAME").is_file() or (ROOT / "CNAME").read_text().strip() != "bluewatermarlin.com":
-        errors.append("CNAME must contain exactly bluewatermarlin.com")
+    if (ROOT / "CNAME").exists():
+        errors.append("CNAME must stay removed: bluewatermarlin.com is served by Azure Static Web Apps, not GitHub Pages")
 
     parsed_pages: dict[Path, PageParser] = {}
     for page in PUBLIC_PAGES:
