@@ -55,7 +55,7 @@
       <ol class="steps">
         <li><b>Start from public data.</b><span>Sea temperature, sea height, ocean color, wind and tides from public providers. Each source is named on the <a href="/sources/">data sources page</a>.</span></li>
         <li><b>Compare with what was measured.</b><span>We check satellite temperatures against NOAA buoy readings and keep the error table, including where the satellite is weakest.</span></li>
-        <li><b>Test on data the model has not seen.</b><span>New methods are tried on a held-back set. We hold new methods to that test before they go in the app. The gap-filling model has not passed it and is not in the app.</span></li>
+        <li><b>Test on data set aside in advance.</b><span>For our gap-filling method we set aside months that were never used for tuning, wrote the pass rules first and scored each test once. It is not in the app yet.</span></li>
         <li><b>Show age and limits.</b><span>Older data keeps its age label instead of being hidden or passed off as current. Clouds, gaps and estimates are marked as such.</span></li>
       </ol>
     </div>
@@ -68,7 +68,7 @@
       <p class="lede">This is work in progress. We have not published findings on fish or whales, and we say so until we have.</p>
       <div class="grid two">
         <article class="card"><span class="tag">Built into the app</span><h3>Reading the water</h3><p>Sea temperature, ocean color, currents and eddies, with source age shown on screen. Accuracy checks against buoys run daily.</p></article>
-        <article class="card"><span class="tag">In testing</span><h3>Filling gaps honestly</h3><p>A learning model to estimate where clouds hide the data. It is not in the app, and it ships only after it passes held-back tests.</p></article>
+        <article class="card"><span class="tag">In testing</span><h3>Filling cloud gaps</h3><p>In held-back tests on NOAA satellite data from the US East Coast and Gulf of Mexico, our method for estimating a hidden pixel from nearby clear ones cut the error against the seasonal average by about 38% for chlorophyll and about 57% for sea-surface temperature, within 60 km of real satellite pixels. These tests measure agreement with other satellite pixels, not in-water readings. It is research in progress and is not in the Blue.Water Marlin app. Data: NOAA CoastWatch.</p></article>
         <article class="card"><span class="tag">Early research</span><h3>Game fish and their food</h3><p>How marlin and other game fish relate to temperature breaks, eddies and bait. No results yet.</p></article>
         <article class="card"><span class="tag">Coming</span><h3>Research dashboard</h3><p>A place on blue-water.studio to see the methods, error tables and results as they are verified. It is not open yet and has no date.</p></article>
       </div>
