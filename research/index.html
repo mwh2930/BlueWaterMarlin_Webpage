@@ -22,10 +22,10 @@
   <div class="wrap">
     <a href="/research/" aria-label="Blue.Water Research home"><img src="/assets/logo/blue-water-logo-light.svg" alt="Blue.Water" width="120" height="17"></a>
     <div class="links">
-      <a href="#questions">Questions</a>
+      <a href="#questions">What we study</a>
       <a href="#methods">Methods</a>
-      <a href="#figures">Figures</a>
-      <a href="#status">Status</a>
+      <a href="#results">Results</a>
+      <a href="#next">What's next</a>
       <a class="app" href="/">Blue.Water Marlin app</a>
     </div>
   </div>
@@ -43,146 +43,81 @@
 
   <section class="block" id="questions">
     <div class="wrap">
-      <p class="kicker">Questions</p>
-      <h2>What we are trying to find out.</h2>
-      <p class="lede">Satellites give offshore anglers and scientists a picture of the sea surface. Our work asks how far that picture can be trusted.</p>
+      <p class="kicker">What we study, and why</p>
+      <h2>How far can a satellite map be trusted?</h2>
+      <p class="lede">Offshore anglers and scientists both lean on satellite maps of sea temperature, color and height. Those maps have gaps, delays and errors. We measure them so the people using the maps know what they are looking at.</p>
       <ul class="questions">
-        <li><b>How accurate are satellite sea-temperature maps?</b><span>We compare them with NOAA buoy readings and keep the error table, including where the satellite is weakest.</span><em class="status">Running daily</em></li>
-        <li><b>Can cloud gaps be filled reliably?</b><span>We test a method that estimates a hidden pixel from nearby clear ones.</span><em class="status">Tested, not in the app</em></li>
-        <li><b>How do eddies and temperature breaks relate to where game fish are found?</b><span>Marlin and other game fish, and the bait they feed on.</span><em class="status">Early research, no results</em></li>
+        <li><b>How close are satellite sea temperatures to buoys?</b><span>Checked daily against NOAA buoy readings.</span></li>
+        <li><b>Can cloud gaps be filled reliably?</b><span>We test a method that estimates a hidden pixel from nearby clear ones.</span></li>
+        <li><b>How do eddies and temperature breaks relate to game fish and their bait?</b><span>Early research. No results yet.</span></li>
       </ul>
     </div>
   </section>
 
   <section class="block tint" id="methods">
     <div class="wrap">
-      <p class="kicker">Methods</p>
-      <h2>Three checks behind the data.</h2>
+      <p class="kicker">Methods, in brief</p>
+      <h2>Public data, compared with measurements.</h2>
       <ol class="method">
-        <li><b>Public sources, named.</b><span>Sea temperature, sea height, ocean color, wind and tides come from public providers, each listed on the <a href="/sources/">data sources page</a>.</span></li>
-        <li><b>Compared with measurements.</b><span>Satellite temperatures are checked against NOAA buoy readings, and the error table is kept.</span></li>
-        <li><b>Tested on data set aside.</b><span>For our cloud-gap method we set aside months that were never used for tuning, wrote the pass rules first and scored each test once.</span></li>
+        <li><b>Public sources, named.</b><span>Each provider is listed on the <a href="/sources/">data sources page</a>.</span></li>
+        <li><b>Compared with buoys.</b><span>Satellite temperatures are matched to NOAA buoy water temperatures from night-time readings, which limits sun warming.</span></li>
+        <li><b>Tested on data set aside.</b><span>For the cloud-gap method we set aside months never used for tuning, wrote the pass rules first and scored each test once.</span></li>
       </ol>
     </div>
   </section>
 
-  <section class="block" id="figures">
+  <section class="block" id="results">
     <div class="wrap">
-      <p class="kicker">See how it works</p>
-      <h2>Why one satellite is not enough.</h2>
-      <p class="lede">Two drawings of what the data can and cannot see.</p>
-      <div class="figs">
-        <figure class="fig">
-          <figcaption class="t">Cloud blocks infrared. Radar sees through it.</figcaption>
-          <svg viewBox="0 0 700 232" role="img" aria-label="Diagram: infrared blocked by cloud, radar altimetry passing through to measure sea height" style="width:100%;height:auto;">
-          <text x="150" y="26" text-anchor="middle" font-family="Inter, sans-serif" font-size="18" font-weight="600" letter-spacing="0.3" fill="#4d5d6c">INFRARED</text>
-          <text x="530" y="26" text-anchor="middle" font-family="Inter, sans-serif" font-size="18" font-weight="600" letter-spacing="0.3" fill="#0071e3">RADAR</text>
-
-          <g stroke="#5b6b7a" stroke-width="2">
-            <line x1="120" y1="42" x2="120" y2="96"></line>
-            <line x1="180" y1="42" x2="180" y2="96"></line>
-          </g>
-          <path d="M104 100 h32 M164 100 h32" stroke="#5b6b7a" stroke-width="2"></path>
-          <path d="M110 108 l20 16 M130 108 l-20 16 M170 108 l20 16 M190 108 l-20 16" stroke="#5b6b7a" stroke-width="1.6"></path>
-
-          <g style="animation:radar-pulse 14s ease-in-out infinite;will-change:transform,opacity;">
-            <g stroke="#0071e3" stroke-width="2">
-              <line x1="500" y1="42" x2="500" y2="168"></line>
-              <line x1="560" y1="42" x2="560" y2="168"></line>
-            </g>
-            <path d="M500 176 l-5 -11 l10 0 Z M560 176 l-5 -11 l10 0 Z" fill="#0071e3"></path>
-          </g>
-
-          <path d="M64 118 c 22 -30, 76 -30, 100 0 c 34 -14, 66 10, 56 30 l -180 0 c -14 -20, 4 -38, 24 -30 Z" fill="#c4d2df" opacity=".85"></path>
-          <path d="M444 118 c 22 -30, 76 -30, 100 0 c 34 -14, 66 10, 56 30 l -180 0 c -14 -20, 4 -38, 24 -30 Z" fill="#c4d2df" opacity=".85"></path>
-
-          <line x1="24" y1="192" x2="336" y2="192" stroke="#5b6b7a" stroke-width="2" stroke-dasharray="7 6"></line>
-          <line x1="364" y1="192" x2="676" y2="192" stroke="#0071e3" stroke-width="2.4"></line>
-          <path d="M364 192 c 60 0, 76 -18, 130 -18 c 54 0, 70 18, 182 18" fill="none" stroke="#0071e3" stroke-width="1.4" opacity=".55" style="transform-box:view-box;transform-origin:0px 192px;animation:dome-swell 14s ease-in-out infinite;will-change:transform;"></path>
-
-        </svg>
-          <p>Illustration. Cloud hides the sea surface from infrared sensors, so temperature maps can go blank. Radar altimeters measure sea height through cloud, which is how eddies can still show up.</p>
-        </figure>
-        <figure class="fig">
-          <figcaption class="t">How a satellite measures an eddy</figcaption>
-          <svg viewBox="0 0 700 262" role="img" aria-label="Cross-section of an anticyclonic eddy as a raised dome of water, measured by radar altimeter ranging from orbit" style="width:100%;height:auto;">
-          <rect x="316" y="26" width="52" height="20" rx="4" fill="#10202e"></rect>
-          <rect x="296" y="32" width="16" height="8" rx="2" fill="#5b6b7a"></rect>
-          <rect x="372" y="32" width="16" height="8" rx="2" fill="#5b6b7a"></rect>
-          <g font-family="Inter, sans-serif" font-size="18" font-weight="600" fill="#4d5d6c" text-anchor="end">
-            <text x="676" y="30">RADAR ALTIMETER</text>
-            <text x="676" y="52">IN ORBIT</text>
-          </g>
-
-          <g stroke="#0071e3" stroke-width="1.8">
-            <line x1="170" y1="58" x2="170" y2="182"></line>
-            <line x1="380" y1="58" x2="380" y2="156"></line>
-          </g>
-          <path d="M170 190 l-5 -11 l10 0 Z M380 164 l-5 -11 l10 0 Z" fill="#0071e3"></path>
-          <g font-family="Inter, sans-serif" font-size="18" font-weight="600" fill="#0071e3" text-anchor="end">
-            <text x="158" y="112">RANGE TO</text>
-            <text x="158" y="134">FLAT WATER</text>
-          </g>
-          <g font-family="Inter, sans-serif" font-size="18" font-weight="600" fill="#0071e3">
-            <text x="396" y="112">SHORTER RANGE</text>
-            <text x="396" y="134">OVER THE DOME</text>
-          </g>
-
-          <g style="transform-box:view-box;transform-origin:0px 196px;animation:dome-swell 14s ease-in-out infinite;will-change:transform;">
-            <path d="M24 196 L230 196 C 300 196, 320 170, 380 170 C 440 170, 460 196, 530 196 L676 196" fill="none" stroke="#10202e" stroke-width="2.4"></path>
-            <path d="M230 196 C 300 196, 320 170, 380 170 C 440 170, 460 196, 530 196 Z" fill="#0071e3" opacity=".12"></path>
-          </g>
-          <line x1="24" y1="196" x2="676" y2="196" stroke="#c4d2df" stroke-width="1" stroke-dasharray="4 5"></line>
-
-          <g stroke="#10202e" stroke-width="1.2">
-            <line x1="380" y1="170" x2="380" y2="196"></line>
-            <line x1="374" y1="170" x2="386" y2="170"></line>
-            <line x1="374" y1="196" x2="386" y2="196"></line>
-          </g>
-          <text x="392" y="190" font-family="Inter, sans-serif" font-size="20" font-weight="600" fill="#10202e">HEIGHT</text>
-
-          <g stroke="#4d5d6c" stroke-width="1.2">
-            <line x1="380" y1="216" x2="530" y2="216"></line>
-            <line x1="380" y1="212" x2="380" y2="220"></line>
-            <line x1="530" y1="212" x2="530" y2="220"></line>
-          </g>
-          <text x="676" y="240" font-family="Inter, sans-serif" font-size="18" font-weight="600" fill="#4d5d6c" text-anchor="end">EDDY RADIUS</text>
-
-          <g style="transform-box:view-box;transform-origin:250px 188px;animation:flow-pulse 14s ease-in-out infinite;will-change:transform,opacity;">
-            <path d="M250 188 a 34 34 0 0 1 34 -12" fill="none" stroke="#0071e3" stroke-width="1.6"></path>
-            <path d="M284 176 l-10 -3 l1 9 Z" fill="#0071e3"></path>
-          </g>
-          <text x="24" y="240" font-family="Inter, sans-serif" font-size="18" font-weight="600" fill="#0071e3">SLOPE DRIVES THE FLOW</text>
-        </svg>
-          <p>Illustration, not to scale. A warm-core eddy is a dome of raised water; altimeters measure its height from orbit, and the slope of the dome drives the flow. The vertical scale is greatly exaggerated, and the sizes shown are not measurements.</p>
-        </figure>
-      </div>
+      <p class="kicker">Results so far</p>
+      <h2>What the checks show, and their limits.</h2>
+      <figure class="fig" style="margin-top:24px">
+        <figcaption class="t">Satellite sea temperature against NOAA buoys, November to December 2026</figcaption>
+        <svg viewBox="0 0 700 300" role="img" aria-label="Bar chart of satellite sea-temperature difference from NOAA buoys, in degrees Celsius. Mean absolute difference: all buoys 0.75, Chesapeake Bay 0.67, Mid-Atlantic offshore 0.78. Root-mean-square difference: 1.24, 0.89 and 1.35.">
+<line x1="200" y1="26" x2="200" y2="236" stroke="#d7e2ec"/><text x="200" y="256" text-anchor="middle" font-family="Inter,Helvetica,Arial,sans-serif" font-size="13" fill="#4d5d6c">0.0</text>
+<line x1="308" y1="26" x2="308" y2="236" stroke="#d7e2ec"/><text x="308" y="256" text-anchor="middle" font-family="Inter,Helvetica,Arial,sans-serif" font-size="13" fill="#4d5d6c">0.4</text>
+<line x1="415" y1="26" x2="415" y2="236" stroke="#d7e2ec"/><text x="415" y="256" text-anchor="middle" font-family="Inter,Helvetica,Arial,sans-serif" font-size="13" fill="#4d5d6c">0.8</text>
+<line x1="522" y1="26" x2="522" y2="236" stroke="#d7e2ec"/><text x="522" y="256" text-anchor="middle" font-family="Inter,Helvetica,Arial,sans-serif" font-size="13" fill="#4d5d6c">1.2</text>
+<line x1="630" y1="26" x2="630" y2="236" stroke="#d7e2ec"/><text x="630" y="256" text-anchor="middle" font-family="Inter,Helvetica,Arial,sans-serif" font-size="13" fill="#4d5d6c">1.6</text>
+<text x="415" y="278" text-anchor="middle" font-family="Inter,Helvetica,Arial,sans-serif" font-size="13" fill="#4d5d6c">°C difference from the buoy</text>
+<text x="188" y="50" text-anchor="end" font-family="Inter,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#10202e">All 27 buoys</text><text x="188" y="68" text-anchor="end" font-family="Inter,Helvetica,Arial,sans-serif" font-size="11.5" fill="#4d5d6c">1,235 readings</text>
+<rect x="200" y="34" width="201.6" height="22" rx="3" fill="#0071e3"/><text x="410" y="50" font-family="Inter,Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#10202e">0.75</text>
+<rect x="200" y="60" width="333.2" height="22" rx="3" fill="#9cc7f2"/><text x="541" y="76" font-family="Inter,Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#10202e">1.24</text>
+<text x="188" y="118" text-anchor="end" font-family="Inter,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#10202e">Chesapeake Bay</text><text x="188" y="136" text-anchor="end" font-family="Inter,Helvetica,Arial,sans-serif" font-size="11.5" fill="#4d5d6c">7 buoys · 339 readings</text>
+<rect x="200" y="102" width="180.1" height="22" rx="3" fill="#0071e3"/><text x="388" y="118" font-family="Inter,Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#10202e">0.67</text>
+<rect x="200" y="128" width="239.2" height="22" rx="3" fill="#9cc7f2"/><text x="447" y="144" font-family="Inter,Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#10202e">0.89</text>
+<text x="188" y="186" text-anchor="end" font-family="Inter,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#10202e">Mid-Atlantic offshore</text><text x="188" y="204" text-anchor="end" font-family="Inter,Helvetica,Arial,sans-serif" font-size="11.5" fill="#4d5d6c">20 buoys · 896 readings</text>
+<rect x="200" y="170" width="209.6" height="22" rx="3" fill="#0071e3"/><text x="418" y="186" font-family="Inter,Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#10202e">0.78</text>
+<rect x="200" y="196" width="362.8" height="22" rx="3" fill="#9cc7f2"/><text x="571" y="212" font-family="Inter,Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#10202e">1.35</text>
+</svg>
+        <p>Dark bars: mean absolute difference. Light bars: root-mean-square difference, which counts large misses more. Satellite readings were within 1 °C (1.8 °F) of the buoy about 4 times in 5, with a mean absolute difference of about 0.75 °C (1.4 °F). Source: MUR sea-surface temperature analysis and NDBC buoy night-time readings (8 Nov to 28 Dec 2026, 1,235 readings, 27 buoys).</p>
+      </figure>
+      <h3 style="margin:28px 0 8px;font-size:19px">Limits of this check</h3>
+      <ul class="limits">
+        <li>One winter span in the Mid-Atlantic and Chesapeake Bay. No Gulf, no summer and no other coasts yet.</li>
+        <li>The buoys may also feed the satellite analysis, so this shows agreement with buoys, not independent accuracy.</li>
+        <li>Buoys read water about 1 m down; the satellite analysis describes the surface. Part of the difference is depth and daily mixing.</li>
+        <li>Differences were larger where temperature changes sharply, so no single number holds everywhere.</li>
+      </ul>
+      <h3 style="margin:28px 0 8px;font-size:19px">Filling cloud gaps</h3>
+      <p class="lede" style="margin-bottom:12px">In held-back tests on NOAA satellite data from the US East Coast and Gulf of Mexico, our method for estimating a hidden pixel from nearby clear ones cut the error against the seasonal average by about 38% for chlorophyll and about 57% for sea-surface temperature, within 60 km of real satellite pixels.</p>
+      <p class="lede">These tests measure agreement with other satellite pixels, not with in-water readings. The method is research in progress and is not in the Blue.Water Marlin app. Data: NOAA CoastWatch.</p>
     </div>
   </section>
 
-  <section class="block tint" id="status">
+  <section class="block tint" id="next">
     <div class="wrap">
-      <p class="kicker">Status</p>
-      <h2>Where each piece stands.</h2>
-      <table class="st">
-        <thead><tr><th>Work</th><th>Status</th><th>Where it is used</th></tr></thead>
-        <tbody>
-          <tr><td>Buoy accuracy checks</td><td>Running daily</td><td>Internal; informs how the app labels readings</td></tr>
-          <tr><td>Cloud-gap filling</td><td>Passed first held-back tests</td><td>Not in the app</td></tr>
-          <tr><td>Game fish and bait research</td><td>Early; no results</td><td>Not in the app</td></tr>
-          <tr><td>Research dashboard (blue-water.studio)</td><td>Not open yet; no date</td><td>Will show methods, error tables and verified results</td></tr>
-        </tbody>
-      </table>
-      <p class="lede" style="margin-top:22px">In held-back tests on NOAA satellite data from the US East Coast and Gulf of Mexico, the cloud-gap method cut the error against the seasonal average by about 38% for chlorophyll and about 57% for sea-surface temperature, within 60 km of real satellite pixels. These tests measure agreement with other satellite pixels, not in-water readings. Data: NOAA CoastWatch.</p>
+      <p class="kicker">What is next</p>
+      <h2>Game fish, and a place to see the data.</h2>
+      <p class="lede">We have started on how marlin and other game fish, and the bait they feed on, relate to temperature breaks and eddies. There are no results yet, and we will not publish any before they are checked.</p>
+      <p class="lede" style="margin-bottom:0">A research dashboard on blue-water.studio will show methods, error tables and verified results. It is not open yet, and there is no date.</p>
     </div>
   </section>
 
-  <section class="block" id="app">
+  <section class="block" id="contact">
     <div class="wrap">
-      <div class="appcta">
-        <div><h3>Blue.Water Marlin</h3><p>The fishing app built on this work. Satellite sea temperature, water color and currents, with the date on every reading. Not in the App Store yet.</p></div>
-        <a class="btn" href="/">See the app</a>
-      </div>
+      <h2>Talk to us.</h2>
+      <p class="lede">Researchers and students who want the methods or the error tables, or who want to compare notes: <a href="mailto:support@bluewatermarlin.com?subject=Blue.Water%20Research">support@bluewatermarlin.com</a>.</p>
+      <p class="lede" style="margin-bottom:0">The fishing app built on this work is <a href="/">Blue.Water Marlin</a>.</p>
     </div>
   </section>
 </main>

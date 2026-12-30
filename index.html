@@ -22,6 +22,7 @@
     <a href="/" aria-label="Blue.Water Marlin home"><img src="/assets/logo/blue-water-logo-dark.svg" alt="Blue.Water" width="100" height="14"></a>
     <div class="links">
       <a href="#features">What you see</a>
+      <a href="#science">The science</a>
       <a href="#pricing">Pricing</a>
       <a href="/support/">Support</a>
       <a href="/research/">Research by Blue.Water</a>
@@ -59,7 +60,110 @@
     </div>
   </section>
 
-  <section class="band alt" id="fresh">
+  <section class="band alt" id="science">
+    <div class="wrap">
+      <p class="eyebrow">The science behind it</p>
+      <h2>Clouds hide the temperature. Eddies still show.</h2>
+      <p class="lede">Temperature maps come from satellites, and satellites cannot see through cloud. Sea height can be measured through it, so Blue.Water Marlin uses both and shows how old each map is.</p>
+      <div class="figs">
+      <figure class="diagram-card" style="border:1px solid rgba(255,255,255,.085);box-shadow:inset 0 1px 0 rgba(255,255,255,.13),inset 0 -1px 0 rgba(0,0,0,.55),0 8px 24px -8px rgba(0,0,0,.7);margin:0;width:100%;max-width:760px;background:linear-gradient(180deg,#27272b 0%,#1a1a1c 52%,#131315 100%);border-radius:18px;padding:28px 26px 22px;display:flex;flex-direction:column;gap:16px;">
+        <figcaption style="font-size:14px;font-weight:600;letter-spacing:-.01em;text-align:left;">Clouds hide the temperature. Radar still sees the water.</figcaption>
+        <div class="diagram-viewport" role="region" aria-label="Cloud and wavelength diagram">
+        <svg viewBox="0 0 700 232" role="img" aria-label="Diagram: infrared blocked by cloud, radar altimetry passing through to measure sea height" style="width:100%;height:auto;">
+          <text x="150" y="26" text-anchor="middle" font-family="Inter, sans-serif" font-size="18" font-weight="600" letter-spacing="0.3" fill="#a1a1a6">INFRARED</text>
+          <text x="530" y="26" text-anchor="middle" font-family="Inter, sans-serif" font-size="18" font-weight="600" letter-spacing="0.3" fill="#2997ff">RADAR</text>
+
+          <g stroke="#8e8e93" stroke-width="2">
+            <line x1="120" y1="42" x2="120" y2="96"></line>
+            <line x1="180" y1="42" x2="180" y2="96"></line>
+          </g>
+          <path d="M104 100 h32 M164 100 h32" stroke="#8e8e93" stroke-width="2"></path>
+          <path d="M110 108 l20 16 M130 108 l-20 16 M170 108 l20 16 M190 108 l-20 16" stroke="#8e8e93" stroke-width="1.6"></path>
+
+          <g style="animation:radar-pulse 14s ease-in-out infinite;will-change:transform,opacity;">
+            <g stroke="#2997ff" stroke-width="2">
+              <line x1="500" y1="42" x2="500" y2="168"></line>
+              <line x1="560" y1="42" x2="560" y2="168"></line>
+            </g>
+            <path d="M500 176 l-5 -11 l10 0 Z M560 176 l-5 -11 l10 0 Z" fill="#2997ff"></path>
+          </g>
+
+          <path d="M64 118 c 22 -30, 76 -30, 100 0 c 34 -14, 66 10, 56 30 l -180 0 c -14 -20, 4 -38, 24 -30 Z" fill="#48484a" opacity=".85"></path>
+          <path d="M444 118 c 22 -30, 76 -30, 100 0 c 34 -14, 66 10, 56 30 l -180 0 c -14 -20, 4 -38, 24 -30 Z" fill="#48484a" opacity=".85"></path>
+
+          <line x1="24" y1="192" x2="336" y2="192" stroke="#8e8e93" stroke-width="2" stroke-dasharray="7 6"></line>
+          <line x1="364" y1="192" x2="676" y2="192" stroke="#2997ff" stroke-width="2.4"></line>
+          <path d="M364 192 c 60 0, 76 -18, 130 -18 c 54 0, 70 18, 182 18" fill="none" stroke="#2997ff" stroke-width="1.4" opacity=".55" style="transform-box:view-box;transform-origin:0px 192px;animation:dome-swell 14s ease-in-out infinite;will-change:transform;"></path>
+
+        </svg>
+        </div>
+      <p style="margin:0;font-size:14px;line-height:1.5;color:#a1a1a6;text-align:left;max-width:62ch;">Cloud blocks the infrared sensors that make temperature maps, so a map can go blank for days. Radar altimeters measure sea height straight through cloud. Illustration.</p></figure>
+      <figure class="diagram-card" style="border:1px solid rgba(255,255,255,.085);box-shadow:inset 0 1px 0 rgba(255,255,255,.13),inset 0 -1px 0 rgba(0,0,0,.55),0 8px 24px -8px rgba(0,0,0,.7);margin:0;width:100%;max-width:760px;background:linear-gradient(180deg,#27272b 0%,#1a1a1c 52%,#131315 100%);border-radius:18px;padding:28px 26px 22px;display:flex;flex-direction:column;gap:18px;">
+        <figcaption style="font-size:14px;font-weight:600;letter-spacing:-.01em;text-align:left;">Eddies show up as a rise in sea height</figcaption>
+        <div class="diagram-viewport" role="region" aria-label="Radar-altimetry diagram">
+        <svg viewBox="0 0 700 262" role="img" aria-label="Cross-section of an anticyclonic eddy as a raised dome of water, measured by radar altimeter ranging from orbit" style="width:100%;height:auto;">
+          <rect x="316" y="26" width="52" height="20" rx="4" fill="#f5f5f7"></rect>
+          <rect x="296" y="32" width="16" height="8" rx="2" fill="#8e8e93"></rect>
+          <rect x="372" y="32" width="16" height="8" rx="2" fill="#8e8e93"></rect>
+          <g font-family="Inter, sans-serif" font-size="18" font-weight="600" fill="#a1a1a6" text-anchor="end">
+            <text x="676" y="30">RADAR ALTIMETER</text>
+            <text x="676" y="52">IN ORBIT</text>
+          </g>
+
+          <g stroke="#2997ff" stroke-width="1.8">
+            <line x1="170" y1="58" x2="170" y2="182"></line>
+            <line x1="380" y1="58" x2="380" y2="156"></line>
+          </g>
+          <path d="M170 190 l-5 -11 l10 0 Z M380 164 l-5 -11 l10 0 Z" fill="#2997ff"></path>
+          <g font-family="Inter, sans-serif" font-size="18" font-weight="600" fill="#2997ff" text-anchor="end">
+            <text x="158" y="112">RANGE TO</text>
+            <text x="158" y="134">FLAT WATER</text>
+          </g>
+          <g font-family="Inter, sans-serif" font-size="18" font-weight="600" fill="#2997ff">
+            <text x="396" y="112">SHORTER RANGE</text>
+            <text x="396" y="134">OVER THE DOME</text>
+          </g>
+
+          <g style="transform-box:view-box;transform-origin:0px 196px;animation:dome-swell 14s ease-in-out infinite;will-change:transform;">
+            <path d="M24 196 L230 196 C 300 196, 320 170, 380 170 C 440 170, 460 196, 530 196 L676 196" fill="none" stroke="#f5f5f7" stroke-width="2.4"></path>
+            <path d="M230 196 C 300 196, 320 170, 380 170 C 440 170, 460 196, 530 196 Z" fill="#2997ff" opacity=".12"></path>
+          </g>
+          <line x1="24" y1="196" x2="676" y2="196" stroke="#48484a" stroke-width="1" stroke-dasharray="4 5"></line>
+
+          <g stroke="#f5f5f7" stroke-width="1.2">
+            <line x1="380" y1="170" x2="380" y2="196"></line>
+            <line x1="374" y1="170" x2="386" y2="170"></line>
+            <line x1="374" y1="196" x2="386" y2="196"></line>
+          </g>
+          <text x="392" y="162" font-family="Inter, sans-serif" font-size="20" font-weight="600" fill="#f5f5f7">HEIGHT</text>
+
+          <g stroke="#a1a1a6" stroke-width="1.2">
+            <line x1="380" y1="216" x2="530" y2="216"></line>
+            <line x1="380" y1="212" x2="380" y2="220"></line>
+            <line x1="530" y1="212" x2="530" y2="220"></line>
+          </g>
+          <text x="676" y="240" font-family="Inter, sans-serif" font-size="18" font-weight="600" fill="#a1a1a6" text-anchor="end">EDDY RADIUS</text>
+
+          <g style="transform-box:view-box;transform-origin:250px 188px;animation:flow-pulse 14s ease-in-out infinite;will-change:transform,opacity;">
+            <path d="M250 188 a 34 34 0 0 1 34 -12" fill="none" stroke="#2997ff" stroke-width="1.6"></path>
+            <path d="M284 176 l-10 -3 l1 9 Z" fill="#2997ff"></path>
+          </g>
+          <text x="24" y="240" font-family="Inter, sans-serif" font-size="18" font-weight="600" fill="#2997ff">SLOPE DRIVES THE FLOW</text>
+        </svg>
+        </div>
+        
+
+        <p style="margin:0;font-size:14px;line-height:1.5;color:#a1a1a6;text-align:left;max-width:62ch;">An eddy is a slow-turning ring of water. From orbit, a warm one shows up as a slight rise in sea height, which is how Blue.Water Marlin outlines eddies. Illustration, not to scale; the vertical scale is greatly exaggerated.</p></figure>
+      </div>
+      <div class="card" style="margin-top:20px">
+        <h3>Checked against real buoys.</h3>
+        <p>In a November to December 2026 check against 27 NOAA buoys in the Mid-Atlantic and Chesapeake Bay, satellite sea temperature was within 1 °C (1.8 °F) of the buoy about 4 times in 5. That is one winter in one region; the limits are on the research page.</p>
+      </div>
+      <p class="family"><a href="/research/">Read the research by Blue.Water</a></p>
+    </div>
+  </section>
+
+  <section class="band" id="fresh">
     <div class="wrap">
       <p class="eyebrow">How old is it?</p>
       <h2>Every map shows its date.</h2>
