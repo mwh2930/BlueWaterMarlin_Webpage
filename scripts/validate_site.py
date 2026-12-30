@@ -397,6 +397,14 @@ def validate() -> tuple[list[str], list[str]]:
                 "staticwebapp.config.json: missing security headers: "
                 + ", ".join(missing_headers)
             )
+        if headers.get("cache-control") != "no-cache":
+            errors.append(
+                "staticwebapp.config.json: globalHeaders cache-control must be no-cache so "
+                "visitors revalidate pages and assets after every publish"
+            )
+        build_script = (ROOT / "scripts/build_static_site.sh").read_text(encoding="utf-8")
+        if "version_assets.py" not in build_script:
+            errors.append("scripts/build_static_site.sh must stamp asset URLs with version_assets.py")
         csp = headers.get("content-security-policy", "")
         for directive in ("default-src 'self'", "frame-ancestors 'none'", "object-src 'none'"):
             if directive not in csp:
