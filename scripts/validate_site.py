@@ -204,7 +204,7 @@ def validate() -> tuple[list[str], list[str]]:
             errors.append(f"{page}: duplicate ids: {', '.join(duplicates)}")
 
         if "B.I.L.L." in text:
-            errors.append(f"{page}: retired product name B.I.L.L. found; use Blue.Water")
+            errors.append(f"{page}: retired product name B.I.L.L. found; use BlueWater Marlin")
 
         if "http://" in text:
             errors.append(f"{page}: insecure http:// URL found")

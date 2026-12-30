@@ -1,6 +1,6 @@
-# Blue.Water — project properties
+# BlueWater Marlin — project properties
 
-Marketing site for **Blue.Water**, an
+Marketing site for **BlueWater Marlin**, an
 offshore satellite chart app. Publisher: Red Oak Media House.
 
 ## Files

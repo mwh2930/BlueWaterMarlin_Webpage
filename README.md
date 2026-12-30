@@ -1,6 +1,6 @@
-# Blue.Water — marketing site
+# BlueWater Marlin — marketing site
 
-Marketing site for **Blue.Water**, an
+Marketing site for **BlueWater Marlin**, an
 offshore satellite chart app. Publisher: Red Oak Media House.
 
 ## Layout
@@ -110,7 +110,7 @@ The homepage **Free Report** button beside the main App Store call to action and
 the footer **Report** link both open `/report/`. The App Store availability and
 pricing wording are unchanged. The report page uses its own stylesheet and script,
 with no external fonts, framework, tracking or direct storage requests.
-Its **Blue.Water Offshore Report** hero includes a centered destination selector and
+Its **BlueWater Marlin Offshore Report** hero includes a centered destination selector and
 a static, labeled contour illustration. The illustration is not a live chart or a
 claim about current conditions.
 Confirming a destination brings its report heading into view and moves keyboard

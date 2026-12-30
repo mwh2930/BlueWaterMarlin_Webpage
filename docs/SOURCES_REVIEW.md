@@ -2,7 +2,7 @@
 
 This is a maintenance record, not a legal opinion or a grant of data-use rights.
 The public document is `sources/index.html`. It covers external origins and
-limitations; Blue.Water calculations and product education remain on the homepage.
+limitations; BlueWater Marlin calculations and product education remain on the homepage.
 
 ## Registry and provider review
 
