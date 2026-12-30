@@ -259,7 +259,6 @@ def validate() -> tuple[list[str], list[str]]:
         errors.append("index.html must link to the canonical /privacy/ route")
 
     required_homepage_copy = (
-        "Projection up to 48 hours",
         "$34.99",
         "$99.99",
         "$8.33",
@@ -292,6 +291,9 @@ def validate() -> tuple[list[str], list[str]]:
         "every chart in this category",
         "being built in the open",
         "Planned",
+        "Project the break",
+        "Projection up to",
+        "no trackers",
         "planned",
     )
     for phrase in forbidden_homepage_copy:
