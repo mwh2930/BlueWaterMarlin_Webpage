@@ -21,6 +21,7 @@ except (OSError, ValueError, KeyError, TypeError) as error:
 DESTINATION_PAGES = tuple(Path("report") / row["id"] / "index.html" for row in DESTINATION_ROWS)
 PUBLIC_PAGES = (
     Path("index.html"),
+    Path("app/index.html"),
     Path("support/index.html"),
     Path("privacy/index.html"),
     Path("sources/index.html"),
@@ -32,6 +33,7 @@ PUBLIC_PAGES = (
 CANONICAL_PAGES = set(PUBLIC_PAGES) - {Path("404.html")}
 EXPECTED_CANONICALS = {
     Path("index.html"): "https://www.bluewatermarlin.com/",
+    Path("app/index.html"): "https://www.bluewatermarlin.com/app/",
     Path("support/index.html"): "https://www.bluewatermarlin.com/support/",
     Path("privacy/index.html"): "https://www.bluewatermarlin.com/privacy/",
     Path("sources/index.html"): "https://www.bluewatermarlin.com/sources/",
@@ -233,13 +235,21 @@ def validate() -> tuple[list[str], list[str]]:
             if target_parser and unquote(parsed.fragment) not in target_parser.ids:
                 errors.append(f"{page}: missing fragment target for {attribute} {reference!r}")
 
-    for page in (Path("index.html"), Path("support/index.html")):
+    for page in (Path("index.html"), Path("app/index.html"), Path("support/index.html")):
         parser = parsed_pages.get(page)
         if parser and "/sources/" not in parser.footer_links:
             errors.append(f"{page}: footer must link to the canonical /sources/ route")
 
-    homepage = (ROOT / "index.html").read_text(encoding="utf-8")
-    if "/report/" not in parsed_pages[Path("index.html")].footer_links:
+    homepage = (ROOT / "app/index.html").read_text(encoding="utf-8")
+    research_home = (ROOT / "index.html").read_text(encoding="utf-8")
+    for needed in ('href="/app/"', 'href="/sources/"', 'href="/support/"', 'href="/privacy/"', '>Report</a>'):
+        if needed not in research_home:
+            errors.append(f"index.html (Blue.Water home): missing link {needed}")
+    for banned in ("Blue.Water Pro", "BlueWater Marlin"):
+        for name, body in (("index.html", research_home), ("app/index.html", homepage)):
+            if banned in body:
+                errors.append(f"{name}: inconsistent product name {banned!r}; use Blue.Water Marlin / Blue.Water Marlin Pro")
+    if "/report/" not in parsed_pages[Path("app/index.html")].footer_links:
         errors.append("index.html: footer must link to /report/")
     if '>Report</a>' not in homepage:
         errors.append("index.html: missing Report button")
@@ -254,8 +264,8 @@ def validate() -> tuple[list[str], list[str]]:
         "$99.99",
         "$8.33",
         "Free chart &amp; plans available.",
-        "Blue.Water Pro · Monthly",
-        "Blue.Water Pro · Annual",
+        "Blue.Water Marlin Pro · Monthly",
+        "Blue.Water Marlin Pro · Annual",
         "Final App Store price",
         "Coming soon",
         "supported regions",
