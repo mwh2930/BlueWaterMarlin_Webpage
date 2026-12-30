@@ -262,7 +262,7 @@ def validate() -> tuple[list[str], list[str]]:
         "$34.99",
         "$99.99",
         "$8.33",
-        "Free chart &amp; plans available.",
+        "Start free. Go Pro when you need more.",
         "Blue.Water Marlin Pro · Monthly",
         "Blue.Water Marlin Pro · Annual",
         "Final App Store price",
